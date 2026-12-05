@@ -36,7 +36,7 @@ hooks** and **composition patterns** — designing clean, accessible, reusable c
 
 The AI **coaches, you decide**. Keep a mandatory **`CHANGELOG.md`** (per-session steps + justified decisions).
 See the full protocol in [`AI_ERA_PROGRAM.md`](../../.instructions/AI_ERA_PROGRAM.md).
-Start from the starter repo [`react/repos/advanced-hooks/`](../../repos/advanced-hooks/) — it ships the coaching
+Start from the [Advanced Hooks starter](https://github.com/rolling-scopes-school/rs-react-setup/tree/advanced-hooks) — it ships the coaching
 harness (`AGENTS.md` + mirrors, `CHANGELOG.md`) and the reading for each decision in `docs/`.
 
 **Decision points for this task:**
