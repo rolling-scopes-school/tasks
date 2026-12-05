@@ -34,7 +34,7 @@ API, or a tiny local mock. **Do not build a backend** — the focus is React.
 
 You are expected to complete this task **with an AI assistant** (Claude, Codex, GitHub Copilot, …). The
 assistant's job is to **coach you, not to write the app for you**. Start from the starter repo
-[`react/repos/functional-components/`](../../repos/functional-components/) — it ships the coaching harness
+[Functional Components starter](https://github.com/rolling-scopes-school/rs-react-setup/tree/functional-components) — it ships the coaching harness
 (`AGENTS.md` + mirrors, `CHANGELOG.md`) and the reading for each decision in `docs/`.
 
 - **You own the code.** You must be able to explain and defend every line.

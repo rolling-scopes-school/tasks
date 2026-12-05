@@ -111,7 +111,7 @@ ATTENTION! Mentors for this course will be first distributed for the graduates o
 
 #### Practical tasks
 
-[Task 7](modules/tasks/performance/performance.md)
+[Task 7](modules/tasks/task-7-performance.md)
 
 - Cross-check review: [Task 6](modules/tasks/task-6-forms.md)
 - Code Review Session with a Mentor: [Task 6](modules/tasks/task-6-forms.md)
@@ -124,10 +124,10 @@ ATTENTION! Mentors for this course will be first distributed for the graduates o
 
 #### Practical tasks
 
-[Task 8](modules/tasks/nextjs-ssr-ssg.md)
+[Task 8](modules/tasks/task-8-nextjs-ssr-ssg.md)
 
-- Cross-check review: [Task 7](modules/tasks/performance/performance.md)
-- Code Review Session with a Mentor: [Task 7](modules/tasks/performance/performance.md)
+- Cross-check review: [Task 7](modules/tasks/task-7-performance.md)
+- Code Review Session with a Mentor: [Task 7](modules/tasks/task-7-performance.md)
 
 ### Week #9 (08th of February 2027)
 
@@ -135,8 +135,8 @@ ATTENTION! Mentors for this course will be first distributed for the graduates o
 
 - [Swagger UI](modules/tasks/final.md)
 
-- Cross-check review: [Task 8](modules/tasks/nextjs-ssr-ssg.md)
-- Code Review Session with a Mentor: [Task 8](modules/tasks/nextjs-ssr-ssg.md)
+- Cross-check review: [Task 8](modules/tasks/task-8-nextjs-ssr-ssg.md)
+- Code Review Session with a Mentor: [Task 8](modules/tasks/task-8-nextjs-ssr-ssg.md)
 
 ### Week #10 (15th of February 2027)
 
