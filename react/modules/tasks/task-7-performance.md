@@ -1,7 +1,7 @@
 # Task 7 — Performance (AI era)
 
 > Part of the revised React program. See the rationale in
-> [`react/.instructions/AI_ERA_PROGRAM.md`](../../../.instructions/AI_ERA_PROGRAM.md).
+> [`react/.instructions/AI_ERA_PROGRAM.md`](../../.instructions/AI_ERA_PROGRAM.md).
 > This task is **profiling-focused** and starts from a **provided unoptimized app** (not a fresh scaffold).
 > It is the one core task **without Playwright** — the focus is measurement and memoization.
 
@@ -23,13 +23,13 @@ Starter code: <https://github.com/rolling-scopes-school/react-performance> (clon
 
 ## 📖 Required theory
 
-- [Profiling Workflow Guide](./profiling-workflow-guide.md)
+- [Profiling Workflow Guide](./performance/profiling-workflow-guide.md)
 - [React DevTools Profiler](https://react.dev/learn/react-developer-tools)
 
 ## 🤖 Working with AI (required)
 
 The AI **coaches, you decide**. Keep a mandatory **`CHANGELOG.md`** (per-session steps + justified decisions).
-See the full protocol in [`AI_ERA_PROGRAM.md`](../../../.instructions/AI_ERA_PROGRAM.md).
+See the full protocol in [`AI_ERA_PROGRAM.md`](../../.instructions/AI_ERA_PROGRAM.md).
 
 **Decision points for this task:**
 
