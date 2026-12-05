@@ -1,8 +1,7 @@
 # Task 3 — State Management + Context (AI era)
 
-> Part of the revised React core. See the program rationale in
-> [`react/.instructions/AI_ERA_PROGRAM.md`](../../.instructions/AI_ERA_PROGRAM.md).
-> This task is **independent** — build it from scratch with function components, routing, and a state library.
+> Part of the revised React program. See the program rationale in [`react/.instructions/AI_ERA_PROGRAM.md`](https://github.com/rolling-scopes-school/tasks/blob/master/react/.instructions/AI_ERA_PROGRAM.md).
+> **Starter:** use your repository created from the [rs-react-setup](https://github.com/rolling-scopes-school/rs-react-setup) template (see [Repository requirements](README.md#repository-requirements)), switch to its **`state-management`** branch, and create your working branch from there.
 
 ## 🧠 What you'll build
 
@@ -24,16 +23,16 @@ Suggested API: **[FakeStore API](https://fakestoreapi.com/)** (no key) or a loca
 
 ## 📖 Required theory
 
-- [State management (Redux Toolkit / Zustand)](../state-management/README.md)
-- [Context API](../context-api/README.md)
+- [State management (Redux Toolkit / Zustand)](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/state-management/README.md)
+- [Context API](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/context-api/README.md)
 - [Playwright](https://playwright.dev/docs/intro) — end-to-end testing.
 
 ## 🤖 Working with AI (required)
 
 The AI **coaches, you decide**. Keep a mandatory **`CHANGELOG.md`** (per-session steps + justified decisions).
-See the full protocol in [`AI_ERA_PROGRAM.md`](../../.instructions/AI_ERA_PROGRAM.md).
-Start from the [State Management starter](https://github.com/rolling-scopes-school/rs-react-setup/tree/state-management) — it ships the coaching
-harness (`AGENTS.md` + mirrors, `CHANGELOG.md`) and the reading for each decision in `docs/`.
+See the full protocol in [`AI_ERA_PROGRAM.md`](https://github.com/rolling-scopes-school/tasks/blob/master/react/.instructions/AI_ERA_PROGRAM.md). This starter ships the
+coaching harness (`AGENTS.md` + mirrors for each assistant, `CHANGELOG.md`) and the reading for each decision
+in `docs/` — the assistant follows those rules and keeps the decision log with you.
 
 **Decision points for this task:**
 
@@ -87,10 +86,11 @@ harness (`AGENTS.md` + mirrors, `CHANGELOG.md`) and the reading for each decisio
 
 ## Technical Requirements
 
-1. Fresh repository; dedicated branch; first commit only `README.md`.
+1. Work on a branch named `state-management_{your-github-account}` created from the `state-management` branch of your `rs-react-setup` repository; open your Pull Request into `state-management` — never into `main`. See [Repository requirements](README.md#repository-requirements) for the full flow.
 2. Stack: **Vite + React + TS + Oxlint + Oxfmt + Husky + Vitest + RTL + Playwright** + chosen state library.
 3. No direct state mutation (Redux/Zustand). Direct DOM only for theme attribute toggling in a `useEffect`.
 4. Keep a `CHANGELOG.md`.
+5. Deploy the app (e.g. GitHub Pages, Netlify, Vercel) and add the live link to the PR description.
 
 ## Penalties
 
@@ -101,6 +101,7 @@ harness (`AGENTS.md` + mirrors, `CHANGELOG.md`) and the reading for each decisio
 - Coverage below thresholds: statements <80% (≥70%): **-10**; <70% (≥50%): **-30**; all <50%: **-50**.
 - No E2E (Playwright) tests: **-30**.
 - Missing `CHANGELOG.md`: **-90**.
+- App not deployed: **-20**.
 
 ## FAQ
 

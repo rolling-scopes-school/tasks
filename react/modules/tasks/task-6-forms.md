@@ -1,11 +1,8 @@
 # Task 6 — Forms (AI era)
 
-> Part of the revised React program. See the rationale in
-> [`react/.instructions/AI_ERA_PROGRAM.md`](../../.instructions/AI_ERA_PROGRAM.md).
-> This task is **independent** — build it from scratch with function components, a store, and a form library.
-> The accessible **modal** and **autocomplete** can be **either reused from [Task 5 — Advanced Hooks](task-5-advanced-hooks.md)
-> or built from scratch following the same principles** — your call. Either way, this task is about **forms**,
-> so don't let those patterns become the focus.
+> Part of the revised React program. See the rationale in [`react/.instructions/AI_ERA_PROGRAM.md`](https://github.com/rolling-scopes-school/tasks/blob/master/react/.instructions/AI_ERA_PROGRAM.md).
+> **Starter:** use your repository created from the [rs-react-setup](https://github.com/rolling-scopes-school/rs-react-setup) template (see [Repository requirements](README.md#repository-requirements)), switch to its **`forms`** branch, and create your working branch from there.
+> The accessible **modal** and **autocomplete** can be **either reused from [Task 5 — Advanced Hooks](task-5-advanced-hooks.md) or built from scratch following the same principles** — your call. Either way, this task is about **forms**, so don't let those patterns become the focus.
 
 ## 🧠 What you'll build
 
@@ -32,17 +29,17 @@ validation, and accessibility**.
 
 - [Task 5 — Advanced Hooks & Patterns](task-5-advanced-hooks.md) — the canonical **accessible modal (Portal)**,
   **controlled/uncontrolled**, and **combobox/autocomplete** patterns; reuse them here or rebuild the same way.
-- [Portals](../portals/README.md) — modal internals, for a refresher
-- [State management (Redux Toolkit / Zustand)](../state-management/README.md)
+- [Portals](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/portals/README.md) — modal internals, for a refresher
+- [State management (Redux Toolkit / Zustand)](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/state-management/README.md)
 - [React Hook Form](https://react-hook-form.com/) · [Zod](https://zod.dev/) or [Yup](https://github.com/jquense/yup)
 - [Playwright](https://playwright.dev/docs/intro) — end-to-end testing.
 
 ## 🤖 Working with AI (required)
 
 The AI **coaches, you decide**. Keep a mandatory **`CHANGELOG.md`** (per-session steps + justified decisions).
-See the full protocol in [`AI_ERA_PROGRAM.md`](../../.instructions/AI_ERA_PROGRAM.md).
-Start from the [Forms starter](https://github.com/rolling-scopes-school/rs-react-setup/tree/forms) — it ships the coaching
-harness (`AGENTS.md` + mirrors, `CHANGELOG.md`) and the reading for each decision in `docs/`.
+See the full protocol in [`AI_ERA_PROGRAM.md`](https://github.com/rolling-scopes-school/tasks/blob/master/react/.instructions/AI_ERA_PROGRAM.md). This starter ships the
+coaching harness (`AGENTS.md` + mirrors for each assistant, `CHANGELOG.md`) and the reading for each decision
+in `docs/` — the assistant follows those rules and keeps the decision log with you.
 
 **Decision points for this task:**
 
@@ -108,20 +105,22 @@ harness (`AGENTS.md` + mirrors, `CHANGELOG.md`) and the reading for each decisio
 
 ## Technical Requirements
 
-1. Fresh repository; dedicated branch; first commit only `README.md`.
+1. Work on a branch named `forms_{your-github-account}` created from the `forms` branch of your `rs-react-setup` repository; open your Pull Request into `forms` — never into `main`. See [Repository requirements](README.md#repository-requirements) for the full flow.
 2. Stack: **Vite + React + TS + Oxlint + Oxfmt + Husky + Vitest + RTL + Playwright** + form + validation +
    state libraries.
 3. Uncontrolled = **without** React Hook Form; the other form = **with** RHF. Both use the shared schema.
 4. Keep a `CHANGELOG.md`.
+5. Deploy the app (e.g. GitHub Pages, Netlify, Vercel) and add the live link to the PR description.
 
 ## Penalties
 
 - TypeScript not used: **-95** · each `any`: **-20** · each `ts-ignore`: **-20**.
 - Validation implemented without **Zod**/**Yup**: **-25**.
-- Direct DOM manipulation inside components: **-50 each**. · Component libraries (MUI/AntD): **-100**.
+- Direct DOM manipulation inside components: **-50 each**. · Component libraries (MUI/AntD, including headless libraries such as Radix/Headless UI): **-100**.
 - Coverage below thresholds: statements <80% (≥70%): **-10**; <70% (≥50%): **-30**; all <50%: **-50**.
 - No E2E (Playwright) tests: **-30**.
 - Missing `CHANGELOG.md`: **-90**.
+- App not deployed: **-20**.
 
 ## FAQ
 
