@@ -100,7 +100,7 @@ The following 10 deep-dive questions are included in the Step 4 evaluation.
 
 1. **Compound component API design:**
 
-   Explain the choice between a compound API and a prop-based API. How do child components obtain shared state through Context? What happens if a child is used outside its parent? How is this decision recorded in `CHANGELOG.md`?
+   Show your compound component implementation in the IDE. Explain the choice between a compound API and a prop-based API. How do child components obtain shared state through Context? What happens if a child is used outside its parent? How is this decision recorded in `CHANGELOG.md`?
 
 2. **Controlled vs. uncontrolled:**
 
@@ -108,7 +108,7 @@ The following 10 deep-dive questions are included in the Step 4 evaluation.
 
 3. **Modal dialog / popover: portal and positioning:**
 
-   Explain rendering through `createPortal`: where is the portal mounted, and how is it removed on unmount? Why was `useLayoutEffect` selected for measuring and positioning the popover instead of `useEffect`? What would the user notice if `useEffect` were used?
+   Show your portal and positioning implementation in the IDE. Explain rendering through `createPortal`: where is the portal mounted, and how is it removed on unmount? Did you use `useLayoutEffect` or `useEffect` for measuring and positioning the popover — and why? If `useLayoutEffect` was not used, what would change if it were applied instead?
 
 4. **Focus management through useRef:**
 

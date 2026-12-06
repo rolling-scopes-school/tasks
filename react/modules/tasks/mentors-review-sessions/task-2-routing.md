@@ -103,11 +103,11 @@ The following 10 deep-dive questions are included in the Step 4 evaluation.
 
 3. **URL as the single source of truth:**
 
-   Show how the page number and search query are read from the URL. Is this state duplicated in `useState`? How do you ensure that the visible page always matches the URL and that changing search resets the page to 1?
+   Show your implementation in the IDE: how the page number and search query are read from the URL. Is this state duplicated in `useState`? How do you ensure that the visible page always matches the URL and that changing search resets the page to 1?
 
 4. **Nested layout and master-detail through `Outlet`:**
 
-   Explain the route tree. How are shared layouts and a detail view rendered beside the list through `Outlet` structured? How does the selected URL schema (nested route with a parameter or query parameter) appear in the route tree? How are page and search parameters preserved when opening and closing details?
+   Show your route configuration in the IDE. How are shared layouts and a detail view rendered beside the list through `Outlet` structured? How does the selected URL schema (nested route with a parameter or query parameter) appear in the route tree? How are page and search parameters preserved when opening and closing details?
 
 5. **Data loading and state handling:**
 

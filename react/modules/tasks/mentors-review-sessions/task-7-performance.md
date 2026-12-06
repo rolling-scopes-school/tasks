@@ -108,23 +108,23 @@ The following 10 deep-dive questions are included in Step 4.
 
 3. **Applying useMemo:**
 
-   Show the calculations wrapped in `useMemo` (filtering and sorting the country list, available-year list, and per-country year data map). What improvement did the profiler show after each change? Are dependency arrays correct, and is the value recalculated more often than necessary? Which calculations did you move out of the sort comparator or render rather than memoizing them?
+   Show your `useMemo` usages in the IDE (filtering and sorting the country list, available-year list, and per-country year data map). What improvement did the profiler show after each change? Are dependency arrays correct, and is the value recalculated more often than necessary? Which calculations did you move out of the sort comparator or render rather than memoizing them?
 
 4. **Applying useCallback:**
 
-   Which handlers are wrapped in `useCallback`, and which memoized consumers receive them? Are there places where `useCallback` has no effect because the consumer is not memoized? How were dependencies on state handled (functional `setState` updates)?
+   Show your `useCallback` usages in the IDE. Which handlers are wrapped, and which memoized consumers receive them? Are there places where `useCallback` has no effect because the consumer is not memoized? How were dependencies on state handled (functional `setState` updates)?
 
 5. **Applying React.memo:**
 
-   Which components are wrapped in `React.memo`, and why those components? How did you verify that props are stable (no new objects, arrays, or inline functions)? Was a custom comparison function used, and why?
+   Show your `React.memo` usages in the IDE. Which components are wrapped, and why those components? How did you verify that props are stable (no new objects, arrays, or inline functions)? Was a custom comparison function used, and why?
 
 6. **Keys in lists and tables:**
 
-   What key problems existed in the starter code (cards in `CountryList`, rows in `DataTable`)? Which stable identifiers are now used, and why is `iso_code` unsuitable, for example? How did incorrect keys affect behavior during sorting and filtering?
+   Show the key assignments in `CountryList` and `DataTable` in the IDE. What key problems existed in the starter code? Which stable identifiers are now used, and why is `iso_code` unsuitable, for example? How did incorrect keys affect behavior during sorting and filtering?
 
 7. **Virtualization:**
 
-   Explain the chosen approach (`react-window`, `react-virtualized`, or a custom implementation). How is card height handled when it depends on the number of selected columns (fixed height, measurement, recalculation when columns change), as well as overscan, scrolling, and accessibility? By how much was the DOM-node count reduced?
+   Show your virtualization implementation in the IDE. Explain the chosen approach (`react-window`, `react-virtualized`, or a custom implementation). How is card height handled when it depends on the number of selected columns (fixed height, measurement, recalculation when columns change), as well as overscan, scrolling, and accessibility? By how much was the DOM-node count reduced?
 
 8. **Optimizations without memoization:**
 

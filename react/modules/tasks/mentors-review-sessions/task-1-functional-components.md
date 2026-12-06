@@ -103,7 +103,7 @@ Justify the structure of the `useEffect` used for Open-Meteo API requests. Does 
 
 4. **Error Boundary architecture and testing mechanism:**
 
-Analyze your implementation of the class-based `ErrorBoundary` component. How is the trigger button for testing its behavior organized, and how is logging of the captured error implemented?
+Show your implementation of the class-based `ErrorBoundary` component in the IDE. How is the trigger button for testing its behavior organized, and how is logging of the captured error implemented?
 
 5. **Type strictness and data contracts:**
 
