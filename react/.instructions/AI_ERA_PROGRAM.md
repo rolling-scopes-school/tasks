@@ -9,12 +9,13 @@
 >
 > - **Done:** an 8-task program under `react/modules/tasks/` (plain filenames; pre-AI originals archived in
 >   `old/`). Playwright (E2E) added from task 2 (except task 7); the final task is +50 → 600.
-> - **Done:** harness repos scaffolded and verified for **Task 1** (`react/repos/functional-components/`),
->   **Task 2** (`react/repos/routing/`, first with Playwright), **Task 3** (`state-management/`), **Task 4**
->   (`queries/`), **Task 5** (`advanced-hooks/`) and **Task 6** (`forms/`), all generated from the task-less
->   template `react/repos/main/`.
-> - **Next:** Task 7 (Performance) and Task 8 (Next.js) harness repos, then a harness dry-run. This document
->   - the task files carry **all context** needed to do so.
+> - **Done:** harness repos scaffolded and verified for **all 8 tasks** — **Task 1**
+>   (`react/repos/functional-components/`), **Task 2** (`react/repos/routing/`, first with Playwright),
+>   **Task 3** (`state-management/`), **Task 4** (`queries/`), **Task 5** (`advanced-hooks/`), **Task 6**
+>   (`forms/`), **Task 7** (`performance/`, profiling-only starter) and **Task 8** (`nextjs-ssr-ssg/`), all
+>   generated from the task-less template `react/repos/main/`.
+> - **Next:** a harness dry-run with real students. This document - the task files carry **all context**
+>   needed to do so.
 
 ---
 
@@ -489,13 +490,48 @@ incl. Cursor, embedded `AI-COACH-RULES`, `verify-harness` + Husky/CI).
 **Next iteration:**
 
 1. `react/.instructions/OPEN_QUESTIONS.md` — track unresolved items (defense gate, Oxlint rule set, deadlines).
-2. Generate the remaining task repos (7, 8) from `react/repos/main/` (README checklist); consider a
-   `new-task` generator script.
+2. ~~Generate the remaining task repos (7, 8) from `react/repos/main/`~~ — **done**; consider a
+   `new-task` generator script to streamline any future task repos.
 3. Update `react/README.md` weekly schedule to the 8-task list.
 4. Generate `cross-check.json` from each task's feature/points table.
 5. Replace each repo's `docs/TASK.md` copy (and the copied `docs/` theory) with direct GitHub links once the
-   tasks are finalized.
+   tasks are finalized. Concretely (per the 29 Nov pilot verification, see "Known issues from pilot
+   verification" below):
+   - Remove/rewrite the `docs/TASK.md` Technical Requirements line "Fresh repository; first commit only
+     `README.md`; work on a dedicated branch" — unsatisfiable from inside the template (one repo, one
+     branch per task, first commit already contains the starter).
+   - Remove the dead `docs/TASK.md` links to `../../repos/<slug>/` (state-management, queries,
+     advanced-hooks, forms) — nothing resolves from the student's repo.
+   - Remove the stale "ships in a later iteration" / "the automated harness ships next iteration" wording
+     in `functional-components`/`routing` `docs/TASK.md` — the harness already ships.
+   - Fix the `../` relative links to theory modules and `AI_ERA_PROGRAM.md` in every `docs/TASK.md` — they
+     don't resolve from the template; either point to direct GitHub links or rely solely on the curated
+     `docs/<topic>.md` + `docs/README.md` index that already ships per repo.
+   - Recopy `docs/router.md` (routing, state-management, queries) from `react/modules/router/README.md` —
+     the shipped copy still references "React Router 6/7 Tutorial" while the course module and
+     `pnpm add react-router` are on v8.
 6. A dedicated E2E theory module under `react/modules/`.
+
+---
+
+## Known issues from pilot verification (29 Nov 2026)
+
+An independent pilot verification of the `rs-react-setup` template (all 7 task branches cloned fresh and
+run locally; a private repo created from the template with "Include all branches" to test the real
+branch/PR flow; CI checked on GitHub) surfaced issues beyond the `docs/TASK.md` wording already tracked in
+item 5 above. These live in the **`rs-react-setup` repo**, not in `tasks`, and should be tracked there as
+issues/PRs:
+
+**Should fix, workable for now:**
+
+- CI runs twice per push to a branch with an open PR (`push` + `pull_request` events both trigger) —
+  wastes Actions minutes on student-private repos. **Fix:** add `concurrency` with cancel-in-progress, or
+  trigger on `pull_request` only.
+- `verify-harness` only checks for the presence of files/blocks/substrings, not their actual content —
+  rewording the body of `CLAUDE.md` while keeping headings intact stays green. Since the mirrors
+  (`AGENTS.md`, `GEMINI.md`, `.github/copilot-instructions.md`, `.cursor/rules/coaching.mdc`) are supposed
+  to byte-match `CLAUDE.md`, `verify-harness` could diff them against each other to catch divergence
+  without false positives.
 
 ---
 

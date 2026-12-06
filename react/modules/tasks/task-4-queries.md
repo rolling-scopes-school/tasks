@@ -1,9 +1,7 @@
 # Task 4 — Data Queries (AI era)
 
-> Part of the revised React core. See the program rationale in
-> [`react/.instructions/AI_ERA_PROGRAM.md`](../../.instructions/AI_ERA_PROGRAM.md).
-> This task is **independent** — build it from scratch with function components, routing, a state library,
-> and a data-query library.
+> Part of the revised React program. See the program rationale in [`react/.instructions/AI_ERA_PROGRAM.md`](https://github.com/rolling-scopes-school/tasks/blob/master/react/.instructions/AI_ERA_PROGRAM.md).
+> **Starter:** use your repository created from the [rs-react-setup](https://github.com/rolling-scopes-school/rs-react-setup) template (see [Repository requirements](README.md#repository-requirements)), switch to its **`queries`** branch, and create your working branch from there.
 
 ## 🧠 What you'll build
 
@@ -23,15 +21,15 @@ fine for learning). PokeAPI or any key-free API works. **No backend** — the fo
 
 ## 📖 Required theory
 
-- [Query solutions (RTK Query / TanStack Query)](../state-management/queries.md)
+- [Query solutions (RTK Query / TanStack Query)](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/state-management/queries.md)
 - [Playwright](https://playwright.dev/docs/intro) — end-to-end testing.
 
 ## 🤖 Working with AI (required)
 
 The AI **coaches, you decide**. Keep a mandatory **`CHANGELOG.md`** (per-session steps + justified decisions).
-See the full protocol in [`AI_ERA_PROGRAM.md`](../../.instructions/AI_ERA_PROGRAM.md).
-Start from the [Data Queries starter](https://github.com/rolling-scopes-school/rs-react-setup/tree/queries) — it ships the coaching
-harness (`AGENTS.md` + mirrors, `CHANGELOG.md`) and the reading for each decision in `docs/`.
+See the full protocol in [`AI_ERA_PROGRAM.md`](https://github.com/rolling-scopes-school/tasks/blob/master/react/.instructions/AI_ERA_PROGRAM.md). This starter ships the
+coaching harness (`AGENTS.md` + mirrors for each assistant, `CHANGELOG.md`) and the reading for each decision
+in `docs/` — the assistant follows those rules and keeps the decision log with you.
 
 **Decision points for this task:**
 
@@ -85,9 +83,10 @@ harness (`AGENTS.md` + mirrors, `CHANGELOG.md`) and the reading for each decisio
 
 ## Technical Requirements
 
-1. Fresh repository; dedicated branch; first commit only `README.md`.
+1. Work on a branch named `queries_{your-github-account}` created from the `queries` branch of your `rs-react-setup` repository; open your Pull Request into `queries` — never into `main`. See [Repository requirements](README.md#repository-requirements) for the full flow.
 2. Stack: **Vite + React + TS + Oxlint + Oxfmt + Husky + Vitest + RTL + Playwright** + state library + query library.
 3. Keep a `CHANGELOG.md`.
+4. Deploy the app (e.g. GitHub Pages, Netlify, Vercel) and add the live link to the PR description.
 
 ## Penalties
 
@@ -97,9 +96,10 @@ harness (`AGENTS.md` + mirrors, `CHANGELOG.md`) and the reading for each decisio
 - Coverage below thresholds: statements <80% (≥70%): **-10**; <70% (≥50%): **-30**; all <50%: **-50**.
 - No E2E (Playwright) tests: **-30**.
 - Missing `CHANGELOG.md`: **-90**.
+- App not deployed: **-20**.
 
 ## FAQ
 
 **RTK Query or TanStack Query?** Match your state library (Redux→RTK Query, Zustand→TanStack Query). Justify in `CHANGELOG.md`.
 **Invalidate vs refetch?** Refetch re-requests the current query; invalidate clears the cache so the next access refetches.
-**Can I use React Query / Redux DevTools?** Yes — they aren't UI libraries.
+**Can I use TanStack Query / Redux DevTools?** Yes — they aren't UI libraries.
