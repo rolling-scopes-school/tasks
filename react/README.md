@@ -5,7 +5,7 @@ This course is aimed at the students of the RS School who have passed RS School 
 - JavaScript
 - TypeScript
 - Git, GitHub (clone, add, commit, push, pull, merge, rebase, pull request flow)
-- NPM, Webpack
+- NPM and bundlers such as Vite, Webpack, or Rollup
 - CSS3 / HTML5
 - Chrome DevTools, Figma
 - Understanding of how to interact with APIs (general understanding of REST and GraphQL)
