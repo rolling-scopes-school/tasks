@@ -124,10 +124,30 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 
 ## FAQ
 
-**Do I migrate my old app?** No — build fresh on this starter (it's already a `create-next-app` App Router project).
-**Do I translate API data?** No — localize UI and navigation only (texts, headings, labels).
-**Where should requests go?** Search results and item details → server (RSC with `searchParams` for the initial load, server actions for search and selection; see Features 9–10). Client data libraries (RTK Query / TanStack Query) are allowed only for extra client-side interactions beyond these requirements. Move as much as possible to the server.
-**When should a component be a server component?** Whenever it needs no state or hooks — better for performance and SEO.
-**How do I serve the CSV?** Build it on the server. A route handler can send it with proper headers (`Content-Type`, `Content-Disposition`); a server action returns the CSV string, and the client downloads it as a `Blob`.
-**What about external images?** Configure `images.remotePatterns` in `next.config`; avoid custom loaders unless strictly necessary.
-**Where to deploy?** Anywhere (Vercel, Netlify, GitHub Pages, …). Vercel integrates tightly with Next.js.
+### Do I migrate my old app?
+
+No — build fresh on this starter (it's already a `create-next-app` App Router project).
+
+### Do I translate API data?
+
+No — localize UI and navigation only (texts, headings, labels).
+
+### Where should requests go?
+
+Search results and item details → server (RSC with `searchParams` for the initial load, server actions for search and selection; see Features 9–10). Client data libraries (RTK Query / TanStack Query) are allowed only for extra client-side interactions beyond these requirements. Move as much as possible to the server.
+
+### When should a component be a server component?
+
+Whenever it needs no state or hooks — better for performance and SEO.
+
+### How do I serve the CSV?
+
+Build it on the server. A route handler can send it with proper headers (`Content-Type`, `Content-Disposition`); a server action returns the CSV string, and the client downloads it as a `Blob`.
+
+### What about external images?
+
+Configure `images.remotePatterns` in `next.config`; avoid custom loaders unless strictly necessary.
+
+### Where to deploy?
+
+Anywhere (Vercel, Netlify, GitHub Pages, …). Vercel integrates tightly with Next.js.

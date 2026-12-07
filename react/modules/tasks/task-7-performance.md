@@ -80,7 +80,18 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 
 ## FAQ
 
-**Why no Playwright here?** This task is about profiling and memoization, not end-to-end behavior.
-**Can I use a virtualization library?** Yes — `react-window`, `react-virtualized`, or your own.
-**Dev or production profiling?** Dev mode — the Profiler works out of the box and shows full component names and render reasons. Absolute timings are inflated compared to production, so compare before/after measured under the same conditions.
-**Should I memoize everything?** No — only where the profiler shows a real cost; over-memoizing can hurt.
+### Why no Playwright here?
+
+This task is about profiling and memoization, not end-to-end behavior.
+
+### Can I use a virtualization library?
+
+Yes — `react-window`, `react-virtualized`, or your own.
+
+### Dev or production profiling?
+
+Dev mode — the Profiler works out of the box and shows full component names and render reasons. Absolute timings are inflated compared to production, so compare before/after measured under the same conditions.
+
+### Should I memoize everything?
+
+No — only where the profiler shows a real cost; over-memoizing can hurt.

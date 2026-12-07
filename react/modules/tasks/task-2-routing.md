@@ -108,6 +108,14 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 
 ## FAQ
 
-**React Router or TanStack Router?** Your choice — justify it in `CHANGELOG.md`. The AI must stay neutral.
-**Does the page param always need to be in the URL?** Yes, e.g. `?page=1` even by default.
-**Must the 404 work locally?** Yes — cross-check runs on localhost.
+### React Router or TanStack Router?
+
+Your choice — justify it in `CHANGELOG.md`. The AI must stay neutral.
+
+### Does the page param always need to be in the URL?
+
+Yes, e.g. `?page=1` even by default.
+
+### Must the 404 work locally?
+
+Yes — cross-check runs on localhost.

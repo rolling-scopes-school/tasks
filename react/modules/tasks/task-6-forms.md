@@ -124,12 +124,29 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 
 ## FAQ
 
-**Do I reuse or rebuild the modal and autocomplete?** Either — reuse your Task 5 (Advanced Hooks) modal
+### Do I reuse or rebuild the modal and autocomplete?
+
+Either — reuse your Task 5 (Advanced Hooks) modal
 (Portal) and combobox, **or** build them from scratch following the same principles. Keep them lean; this
 task's points are for the forms, not those patterns.
-**What is an uncontrolled form here?** Inputs are not driven by React state; read values via `FormData` or
+
+### What is an uncontrolled form here?
+
+Inputs are not driven by React state; read values via `FormData` or
 refs, validate on submit.
-**Store only the latest submission?** No — keep a history and show all as cards.
-**Are Tailwind / icon libraries allowed?** Yes — they are not UI component libraries.
-**How do I test file upload?** `userEvent.upload` in RTL; a real file input flow in Playwright.
-**Do both forms share the schema?** Yes — one Zod/Yup schema applied to both.
+
+### Store only the latest submission?
+
+No — keep a history and show all as cards.
+
+### Are Tailwind / icon libraries allowed?
+
+Yes — they are not UI component libraries.
+
+### How do I test file upload?
+
+`userEvent.upload` in RTL; a real file input flow in Playwright.
+
+### Do both forms share the schema?
+
+Yes — one Zod/Yup schema applied to both.

@@ -108,6 +108,14 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 
 ## FAQ
 
-**Why no memoization?** It's covered thoroughly in the Performance task; this task is about hook mechanics and API design.
-**Is `useSyncExternalStore` required?** No — it's a bonus (e.g., a toast store). Render props are for comprehension only.
-**How do I test focus/keyboard?** Use `userEvent` (tab, arrow keys, escape) and assert focus/roles with RTL.
+### Why no memoization?
+
+It's covered thoroughly in the Performance task; this task is about hook mechanics and API design.
+
+### Is `useSyncExternalStore` required?
+
+No — it's a bonus (e.g., a toast store). Render props are for comprehension only.
+
+### How do I test focus/keyboard?
+
+Use `userEvent` (tab, arrow keys, escape) and assert focus/roles with RTL.

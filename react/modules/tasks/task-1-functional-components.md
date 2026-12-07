@@ -139,6 +139,14 @@ interface SavedLocation {
 
 ## FAQ
 
-**Which weather API?** Open-Meteo is recommended (no key). Any key-free API works.
-**Do I need a backend?** No — use a public API or a tiny local mock.
-**Can the AI write the whole thing?** No. It coaches; you decide, implement with understanding, and log it.
+### Which weather API?
+
+Open-Meteo is recommended (no key). Any key-free API works.
+
+### Do I need a backend?
+
+No — use a public API or a tiny local mock.
+
+### Can the AI write the whole thing?
+
+No. It coaches; you decide, implement with understanding, and log it.

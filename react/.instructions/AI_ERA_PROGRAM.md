@@ -288,13 +288,86 @@ weather?: { tempC, code, fetchedAt }, status: 'idle'|'loading'|'success'|'error'
   - Unit tests (components + hooks) — **10**
   - E2E tests (modal focus trap + ESC, combobox keyboard nav, tabs) — **15**
 
-### Isolated tasks
+### Task 6 — Forms
 
-- **Forms** (task 6) — migrated to the new pattern (incl. E2E); harness repo at `react/repos/forms/`.
-- **Performance** — keep current spec (already ships a starter repo + `PERFORMANCE.md`); add the harness.
-- **Next.js (SSR/SSG)** — **rebuild from scratch** with `create-next-app` (App Router). Drops
-  "migrate from `api-queries` branch"; keeps i18n (next-intl), RSC, server actions, `next/image`,
-  SSG About, server-rendered search. Uses ESLint per Next defaults (Oxlint carve-out).
+- **Domain:** Form playground — the same data captured two ways: an **uncontrolled** form (values read via
+  `FormData`/refs) and a **React Hook Form** form, both opened in an accessible modal (Portal; reuse from
+  Task 5 or rebuild following the same principles), both validated by a shared schema, with successful
+  submissions stored and displayed as cards on the main page. No backend — focus is form handling,
+  validation, and accessibility.
+- **Concepts:** controlled vs uncontrolled (applied case of the Task 5 concept); **React Hook Form**;
+  shared **Zod or Yup** schema; Portal modal + focus trap; country autocomplete (combobox from Task 5 or
+  rebuilt); image upload → base64 with type/size validation; store for submissions; end-to-end testing.
+- **Required theory:** `modules/advanced-hooks` (Portal, controlled/uncontrolled, combobox patterns from
+  Task 5); `modules/portals`; `modules/state-management`; React Hook Form + Zod/Yup docs; Playwright.
+- **Decision points:** **validation library** (Zod vs Yup — present tradeoffs neutrally; one schema drives
+  both forms); **state library** (RTK vs Zustand for submissions and the countries list); **uncontrolled
+  strategy** (`FormData` vs refs); **modal & autocomplete — reuse or rebuild** from Task 5 (weigh time vs
+  fit); **E2E scope & structure** (which journeys: fill + submit each form, validation errors, image
+  upload, new-card highlight).
+- **Feature / points:**
+  - Project setup (Vite+TS+Oxlint+Oxfmt+Husky) — **5**
+  - Accessible modal (Portal + focus trap + ESC + click-outside + focus returned to trigger) — **10**
+  - Two forms with all fields (name, age, email, gender, terms, passwords + strength indicator, country autocomplete, image upload) — **25**
+  - Shared Zod/Yup schema validating both forms (name, age, email, passwords-match, image type/size, country exists) — **15**
+  - Submissions in store (RTK or Zustand); countries list in store — **10**
+  - Submission display: modal closes + resets on success; cards on main page; newest highlighted — **10**
+  - Unit tests (forms, modal, store, utilities — password strength, image→base64); ≥80% statements — **10**
+  - E2E tests (fill + submit each form, see validation errors, upload image, verify card + highlight) — **15**
+
+### Task 7 — Performance
+
+- **Domain:** CO₂-emissions dashboard — optimize a **provided intentionally unoptimized starter app**.
+  All features are already implemented; the student profiles, fixes bottlenecks, and measures improvement.
+  Starts from a provided starter, **not** a fresh scaffold. The one task **without Playwright**.
+- **Concepts:** React DevTools Profiler (flame charts, commit durations); `useMemo` for computed values;
+  `useCallback` for handlers; `React.memo` to skip unnecessary re-renders; correct list **keys**;
+  **virtualization** for large lists. **Explicitly excludes** Playwright E2E (profiling focus).
+- **Required theory:** `task-7-profiling-workflow-guide.md`; React DevTools Profiler docs.
+- **Decision points:** **where each optimization belongs** (which computations, handlers, and components
+  warrant memoization — justified by _profiler evidence_, not applied blindly; AI must not "optimize
+  everything"); **virtualization approach** (library — `react-window`/`react-virtualized` — vs hand-rolled
+  window, with tradeoffs); **measurement methodology** (which interactions to profile; which metrics prove
+  improvement).
+- **Feature / points:**
+  - Phase 1: initial profiling / baseline — profile sort, search, year change, column toggle; capture commit/render durations + flame charts in `PERFORMANCE.md` — **15**
+  - `useMemo` for computed values (profiler-justified) — **12**
+  - `useCallback` for handlers (profiler-justified) — **12**
+  - `React.memo` to cut unnecessary re-renders (profiler-justified) — **12**
+  - Correct keys for all lists/tables — **12**
+  - Virtualization for the large list — **22**
+  - Phase 3: final profiling / comparison — re-profile same interactions; before/after screenshots + % improvement per metric in `PERFORMANCE.md` — **15**
+
+### Task 8 — Next.js SSR/SSG
+
+- **Domain:** Server-rendered app using **Next.js (App Router)** — search results + detail panel (suggested
+  API: Rick & Morty, GitHub REST, or PokeAPI), with internationalization, image optimization, server
+  actions, and an SSG About page. Built from scratch on the `create-next-app` starter;
+  **no migration** from a prior task branch.
+- **Concepts:** SSR vs CSR vs SSG and when each applies; **React Server Components** (server vs client
+  component boundary); **App Router** (file-based routing, shared layouts, `searchParams`); **server
+  actions** for search and detail selection; **next-intl** for i18n; **`next/image`**; E2E against a
+  production server (`next build && next start`). Uses **ESLint per Next defaults** (Oxlint carve-out for
+  this task only).
+- **Required theory:** `modules/nextjs-ssr-ssg`; Next.js App Router docs; Server and Client Components
+  guide; Forms and Server Actions guide; next-intl docs; Playwright.
+- **Decision points:** **server vs client components** per route/component (move as much as possible to the
+  server); **static (SSG) vs dynamic (SSR)** rendering per route; **server actions vs client data
+  libraries** (RTK Query/TanStack Query allowed only for extra client-side interactions beyond the
+  requirements); **E2E scope & structure** (locale switch, navigation across server-rendered routes, search
+  via server action, CSV export; run against production server).
+- **Feature / points:**
+  - Fresh Next.js App Router setup (TypeScript, file-based routing, ESLint per Next defaults) — **5**
+  - Internationalization (next-intl, ≥2 locales, client-side language switcher) — **10**
+  - Shared root layout — **5**
+  - 404 page — **5**
+  - Image rendering via `next/image` (with `remotePatterns`; auto-awarded if API has no images) — **10**
+  - Localized links via next-intl `createNavigation` — **10**
+  - About page as SSG server component (server-only + statically generated) — **10**
+  - Server-side CSV export via server action or route handler — **10**
+  - Search results page: server-rendered initial load + server components for results list and layout — **10**
+  - Server actions for search submissions and item detail selection — **10**
+  - E2E tests (locale switch, navigation, search via server action, CSV export; vs production server) — **15**
 
 ---
 

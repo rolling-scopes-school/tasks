@@ -105,5 +105,10 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 
 ## FAQ
 
-**Redux Toolkit or Zustand?** Your choice — justify in `CHANGELOG.md`. AI stays neutral, but reminds you it pairs with Task 4.
-**Why not put the cart in Context?** Explain this in your rationale.
+### Redux Toolkit or Zustand?
+
+Your choice — justify in `CHANGELOG.md`. AI stays neutral, but reminds you it pairs with Task 4.
+
+### Why not put the cart in Context?
+
+Explain this in your rationale.

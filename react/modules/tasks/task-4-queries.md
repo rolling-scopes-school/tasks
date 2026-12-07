@@ -100,6 +100,14 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 
 ## FAQ
 
-**RTK Query or TanStack Query?** Match your state library (Redux→RTK Query, Zustand→TanStack Query). Justify in `CHANGELOG.md`.
-**Invalidate vs refetch?** Refetch re-requests the current query; invalidate clears the cache so the next access refetches.
-**Can I use TanStack Query / Redux DevTools?** Yes — they aren't UI libraries.
+### RTK Query or TanStack Query?
+
+Match your state library (Redux→RTK Query, Zustand→TanStack Query). Justify in `CHANGELOG.md`.
+
+### Invalidate vs refetch?
+
+Refetch re-requests the current query; invalidate clears the cache so the next access refetches.
+
+### Can I use TanStack Query / Redux DevTools?
+
+Yes — they aren't UI libraries.
