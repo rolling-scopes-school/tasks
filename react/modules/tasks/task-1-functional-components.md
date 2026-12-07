@@ -1,7 +1,8 @@
 # Task 1 — Functional Components, State & Testing (AI era)
 
-> Part of the revised React program. See the program rationale in [`react/.instructions/AI_ERA_PROGRAM.md`](https://github.com/rolling-scopes-school/tasks/blob/master/react/.instructions/AI_ERA_PROGRAM.md).
-> **Starter:** use your repository created from the [rs-react-setup](https://github.com/rolling-scopes-school/rs-react-setup) template (see [Repository requirements](README.md#repository-requirements)), switch to its **`functional-components`** branch, and create your working branch from there.
+> Part of the revised React core. See the program rationale in [`react/.instructions/AI_ERA_PROGRAM.md`](https://github.com/rolling-scopes-school/tasks/blob/master/react/.instructions/AI_ERA_PROGRAM.md).
+
+> **Starter:** use your repository created from the [rs-react-setup](https://github.com/rolling-scopes-school/rs-react-setup) template (see [Repository requirements](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/README.md#repository-requirements)), switch to its **`functional-components`** branch, and create your working branch from there.
 
 ## 🧠 What you'll build
 
@@ -121,7 +122,7 @@ interface SavedLocation {
 
 ## Technical Requirements
 
-1. Work on a branch named `functional-components_{your-github-account}` created from the `functional-components` branch of your `rs-react-setup` repository; open your Pull Request into `functional-components` — never into `main`. See [Repository requirements](README.md#repository-requirements) for the full flow.
+1. Work on a branch named `functional-components_{your-github-account}` created from the `functional-components` branch of your `rs-react-setup` repository; open your Pull Request into `functional-components` — never into `main`. See [Repository requirements](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/README.md#repository-requirements) for the full flow.
 2. Stack: **Vite + React + TypeScript + Oxlint + Oxfmt + Husky + Vitest + RTL** (+ MSW optional).
 3. Decompose the UI into components (e.g., `SearchBar`, `WeatherCard`, `SavedLocations`, `ErrorBoundary`).
 4. Keep a `CHANGELOG.md` as described in "Working with AI".

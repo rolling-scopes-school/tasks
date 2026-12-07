@@ -1,8 +1,11 @@
 # Task 7 — Performance (AI era)
 
 > Part of the revised React program. See the rationale in [`react/.instructions/AI_ERA_PROGRAM.md`](https://github.com/rolling-scopes-school/tasks/blob/master/react/.instructions/AI_ERA_PROGRAM.md).
-> **Starter:** use your repository created from the [rs-react-setup](https://github.com/rolling-scopes-school/rs-react-setup) template (see [Repository requirements](README.md#repository-requirements)), switch to its **`performance`** branch, and create your working branch from there.
+
+> **Starter:** use your repository created from the [rs-react-setup](https://github.com/rolling-scopes-school/rs-react-setup) template (see [Repository requirements](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/README.md#repository-requirements)), switch to its **`performance`** branch, and create your working branch from there.
+
 > This task is **profiling-focused** and starts from a **provided unoptimized app** (not a fresh scaffold).
+
 > It is the one core task **without Playwright** — the focus is measurement and memoization.
 
 ## 🧠 What you'll build
@@ -24,7 +27,7 @@ CO₂ dataset (~90 MB) into `public/data/` (re-run with `pnpm data` if it failed
 
 ## 📖 Required theory
 
-- [Profiling Workflow Guide](task-7-profiling-workflow-guide.md)
+- [Profiling Workflow Guide](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/task-7-profiling-workflow-guide.md)
 - [React DevTools Profiler](https://react.dev/learn/react-developer-tools)
 
 ## 🤖 Working with AI (required)
@@ -67,7 +70,7 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 
 ## Technical Requirements
 
-1. Work on a branch named `performance_{your-github-account}` created from the `performance` branch of your `rs-react-setup` repository; open your Pull Request into `performance` — never into `main`. See [Repository requirements](README.md#repository-requirements) for the full flow.
+1. Work on a branch named `performance_{your-github-account}` created from the `performance` branch of your `rs-react-setup` repository; open your Pull Request into `performance` — never into `main`. See [Repository requirements](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/README.md#repository-requirements) for the full flow.
 2. Run and profile in **development mode**; keep the app functional after optimizing.
 3. **No React Compiler / automatic memoization** — the goal is learning manual optimization.
 4. Keep both a `PERFORMANCE.md` (the report) and a `CHANGELOG.md` (decisions).

@@ -1,7 +1,8 @@
 # Task 5 — Advanced Hooks & Patterns (AI era)
 
 > Part of the revised React program. See the program rationale in [`react/.instructions/AI_ERA_PROGRAM.md`](https://github.com/rolling-scopes-school/tasks/blob/master/react/.instructions/AI_ERA_PROGRAM.md).
-> **Starter:** use your repository created from the [rs-react-setup](https://github.com/rolling-scopes-school/rs-react-setup) template (see [Repository requirements](README.md#repository-requirements)), switch to its **`advanced-hooks`** branch, and create your working branch from there.
+
+> **Starter:** use your repository created from the [rs-react-setup](https://github.com/rolling-scopes-school/rs-react-setup) template (see [Repository requirements](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/README.md#repository-requirements)), switch to its **`advanced-hooks`** branch, and create your working branch from there.
 
 ## 🧠 What you'll build
 
@@ -13,7 +14,7 @@ hooks** and **composition patterns** — designing clean, accessible, reusable c
 
 > **Reused downstream:** the **accessible modal (Portal)**, **controlled vs uncontrolled**, and
 > **combobox / autocomplete** patterns you build here are the canonical versions — in
-> [Task 6 — Forms](task-6-forms.md) you can **reuse them or rebuild them the same way** (that task focuses on form
+> [Task 6 — Forms](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/task-6-forms.md) you can **reuse them or rebuild them the same way** (that task focuses on form
 > handling, not re-deriving these). Build them as clean, portable components you can carry across.
 
 ## 🎯 Skills / Learning objectives
@@ -90,7 +91,7 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 
 ## Technical Requirements
 
-1. Work on a branch named `advanced-hooks_{your-github-account}` created from the `advanced-hooks` branch of your `rs-react-setup` repository; open your Pull Request into `advanced-hooks` — never into `main`. See [Repository requirements](README.md#repository-requirements) for the full flow.
+1. Work on a branch named `advanced-hooks_{your-github-account}` created from the `advanced-hooks` branch of your `rs-react-setup` repository; open your Pull Request into `advanced-hooks` — never into `main`. See [Repository requirements](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/README.md#repository-requirements) for the full flow.
 2. Stack: **Vite + React + TS + Oxlint + Oxfmt + Husky + Vitest + RTL + Playwright**.
 3. Accessibility matters: keyboard operability and correct ARIA wiring are part of the score.
 4. Keep a `CHANGELOG.md`.

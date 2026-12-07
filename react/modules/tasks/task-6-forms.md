@@ -1,8 +1,10 @@
 # Task 6 — Forms (AI era)
 
 > Part of the revised React program. See the rationale in [`react/.instructions/AI_ERA_PROGRAM.md`](https://github.com/rolling-scopes-school/tasks/blob/master/react/.instructions/AI_ERA_PROGRAM.md).
-> **Starter:** use your repository created from the [rs-react-setup](https://github.com/rolling-scopes-school/rs-react-setup) template (see [Repository requirements](README.md#repository-requirements)), switch to its **`forms`** branch, and create your working branch from there.
-> The accessible **modal** and **autocomplete** can be **either reused from [Task 5 — Advanced Hooks](task-5-advanced-hooks.md) or built from scratch following the same principles** — your call. Either way, this task is about **forms**, so don't let those patterns become the focus.
+
+> **Starter:** use your repository created from the [rs-react-setup](https://github.com/rolling-scopes-school/rs-react-setup) template (see [Repository requirements](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/README.md#repository-requirements)), switch to its **`forms`** branch, and create your working branch from there.
+
+> The accessible **modal** and **autocomplete** can be **either reused from [Task 5 — Advanced Hooks](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/task-5-advanced-hooks.md) or built from scratch following the same principles** — your call. Either way, this task is about **forms**, so don't let those patterns become the focus.
 
 ## 🧠 What you'll build
 
@@ -27,7 +29,7 @@ validation, and accessibility**.
 
 ## 📖 Required theory
 
-- [Task 5 — Advanced Hooks & Patterns](task-5-advanced-hooks.md) — the canonical **accessible modal (Portal)**,
+- [Task 5 — Advanced Hooks & Patterns](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/task-5-advanced-hooks.md) — the canonical **accessible modal (Portal)**,
   **controlled/uncontrolled**, and **combobox/autocomplete** patterns; reuse them here or rebuild the same way.
 - [Portals](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/portals/README.md) — modal internals, for a refresher
 - [State management (Redux Toolkit / Zustand)](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/state-management/README.md)
@@ -62,7 +64,7 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 
 ### Feature 2: Accessible modal host (**10 points**)
 
-- An accessible modal — **reuse the one from [Task 5](task-5-advanced-hooks.md), or build it from scratch following
+- An accessible modal — **reuse the one from [Task 5](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/task-5-advanced-hooks.md), or build it from scratch following
   the same principles**: rendered through a **Portal**, with **focus trap**, **ESC to close**, **click-outside
   to close**, and **focus returned** to the trigger. The same modal hosts either form. Points are for correct,
   accessible **behavior** — the modal isn't the focus of this task, so keep it lean whichever route you take.
@@ -105,7 +107,7 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 
 ## Technical Requirements
 
-1. Work on a branch named `forms_{your-github-account}` created from the `forms` branch of your `rs-react-setup` repository; open your Pull Request into `forms` — never into `main`. See [Repository requirements](README.md#repository-requirements) for the full flow.
+1. Work on a branch named `forms_{your-github-account}` created from the `forms` branch of your `rs-react-setup` repository; open your Pull Request into `forms` — never into `main`. See [Repository requirements](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/README.md#repository-requirements) for the full flow.
 2. Stack: **Vite + React + TS + Oxlint + Oxfmt + Husky + Vitest + RTL + Playwright** + form + validation +
    state libraries.
 3. Uncontrolled = **without** React Hook Form; the other form = **with** RHF. Both use the shared schema.

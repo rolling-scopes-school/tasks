@@ -1,9 +1,9 @@
 # Task 8 — Next.js SSR / SSG (AI era)
 
 > Part of the revised React program. See the rationale in [`react/.instructions/AI_ERA_PROGRAM.md`](https://github.com/rolling-scopes-school/tasks/blob/master/react/.instructions/AI_ERA_PROGRAM.md).
-> **Starter:** use your repository created from the [rs-react-setup](https://github.com/rolling-scopes-school/rs-react-setup) template (see [Repository requirements](README.md#repository-requirements)), switch to its **`nextjs-ssr-ssg`** branch, and create your working branch from there.
-> This starter is already a fresh `create-next-app` (App Router) project; build the app from scratch on
-> top of it.
+
+> **Starter:** use your repository created from the [rs-react-setup](https://github.com/rolling-scopes-school/rs-react-setup) template (see [Repository requirements](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/README.md#repository-requirements)), switch to its **`nextjs-ssr-ssg`** branch, and create your working branch from there. This starter is already a fresh `create-next-app` (App Router) project; build the app from scratch on top of it.
+
 > **Change from the old task:** there is **no migration** from a previous `api-queries` branch.
 
 ## 🧠 What you'll build
@@ -106,7 +106,7 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 
 ## Technical Requirements
 
-1. Work on a branch named `nextjs-ssr-ssg_{your-github-account}` created from the `nextjs-ssr-ssg` branch of your `rs-react-setup` repository; open your Pull Request into `nextjs-ssr-ssg` — never into `main`. See [Repository requirements](README.md#repository-requirements) for the full flow.
+1. Work on a branch named `nextjs-ssr-ssg_{your-github-account}` created from the `nextjs-ssr-ssg` branch of your `rs-react-setup` repository; open your Pull Request into `nextjs-ssr-ssg` — never into `main`. See [Repository requirements](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/README.md#repository-requirements) for the full flow.
 2. **Next.js App Router + TypeScript.** ESLint per Next defaults (this task is the Oxlint carve-out).
    **Playwright** is still required for E2E.
 3. Theme switching (if included) implemented by hand (React Context + optional `localStorage`); no `next-themes`.
