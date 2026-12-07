@@ -1,7 +1,8 @@
 # Task 2 — Routing (SPA) (AI era)
 
 > Part of the revised React program. See the program rationale in [`react/.instructions/AI_ERA_PROGRAM.md`](https://github.com/rolling-scopes-school/tasks/blob/master/react/.instructions/AI_ERA_PROGRAM.md).
-> **Starter:** use your repository created from the [rs-react-setup](https://github.com/rolling-scopes-school/rs-react-setup) template (see [Repository requirements](README.md#repository-requirements)), switch to its **`routing`** branch, and create your working branch from there.
+
+> **Starter:** use your repository created from the [rs-react-setup](https://github.com/rolling-scopes-school/rs-react-setup) template (see [Repository requirements](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/README.md#repository-requirements)), switch to its **`routing`** branch, and create your working branch from there.
 
 ## 🧠 What you'll build
 
@@ -90,7 +91,7 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 
 ## Technical Requirements
 
-1. Work on a branch named `routing_{your-github-account}` created from the `routing` branch of your `rs-react-setup` repository; open your Pull Request into `routing` — never into `main`. See [Repository requirements](README.md#repository-requirements) for the full flow.
+1. Work on a branch named `routing_{your-github-account}` created from the `routing` branch of your `rs-react-setup` repository; open your Pull Request into `routing` — never into `main`. See [Repository requirements](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/README.md#repository-requirements) for the full flow.
 2. Stack: **Vite + React + TS + Oxlint + Oxfmt + Husky + Vitest + RTL + Playwright**.
 3. Function components only (no class components needed here).
 4. Keep a `CHANGELOG.md`.
@@ -108,6 +109,14 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 
 ## FAQ
 
-**React Router or TanStack Router?** Your choice — justify it in `CHANGELOG.md`. The AI must stay neutral.
-**Does the page param always need to be in the URL?** Yes, e.g. `?page=1` even by default.
-**Must the 404 work locally?** Yes — cross-check runs on localhost.
+### React Router or TanStack Router?
+
+Your choice — justify it in `CHANGELOG.md`. The AI must stay neutral.
+
+### Does the page param always need to be in the URL?
+
+Yes, e.g. `?page=1` even by default.
+
+### Must the 404 work locally?
+
+Yes — cross-check runs on localhost.

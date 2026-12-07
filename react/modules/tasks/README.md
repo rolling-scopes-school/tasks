@@ -29,7 +29,7 @@ theory to read for each decision.
 
 - **Create your repository from the template once**, at the start of the course:
   1. Open **[rs-react-setup](https://github.com/rolling-scopes-school/rs-react-setup)**.
-  2. Click **Use this template → Create a new repository**.
+  2. Click **Use this template → Create a new public repository**.
   3. **Important:** tick **Include all branches** — this is the only way to get every task's branch into
      your own repository:
      - `functional-components` — Task 1
@@ -40,14 +40,13 @@ theory to read for each decision.
      - `forms` — Task 6
      - `performance` — Task 7
      - `nextjs-ssr-ssg` — Task 8
-  4. Make the repository **private** under your personal account.
+  4. Your repository must be **public** throughout the entire course..
 - **Per task:** switch to the branch for the current task, create **your own working branch from it**
   named `<task-branch>_{your-github-account}` (e.g. `routing_johndoe`), and do the work there. Do not
   create your working branch from `main` — `main` is a task-less template and does not contain the
   task's starter code.
 - The commit history should reflect the process of creating the app. Refer to [Commit requirements](https://rs.school/docs/git-convention#commit-requirements) for details.
 - Once development is complete, open a Pull Request from **your working branch into the task's branch** (e.g. `routing`), **not** into `main` and **not** into another task's branch — the task branches have no shared git history with `main` or with each other, so a PR targeting `main` cannot be opened. Refer to [Pull Request requirements](https://rs.school/docs/mentoring/pull-request-review-process#pull-request-requirements-pr) for details.
-- After completing the module, private repository should be made **public** for the duration of the cross-check (please check the schedule). When the cross-check is finished, repository should be made private again.
 - For all tasks **except Task 7 (Performance)**, deploy the app (e.g. GitHub Pages, Netlify, Vercel) and add the live link to the PR description — see the task's own Technical Requirements. Task 7 has no deployable app (it's a profiling exercise on a provided starter), so this step is skipped there.
 
 **Do not merge the Pull Request from your working branch into the task's branch, and do not merge task branches into `main`.**

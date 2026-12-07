@@ -1,9 +1,9 @@
 # Task 8 — Next.js SSR / SSG (AI era)
 
 > Part of the revised React program. See the rationale in [`react/.instructions/AI_ERA_PROGRAM.md`](https://github.com/rolling-scopes-school/tasks/blob/master/react/.instructions/AI_ERA_PROGRAM.md).
-> **Starter:** use your repository created from the [rs-react-setup](https://github.com/rolling-scopes-school/rs-react-setup) template (see [Repository requirements](README.md#repository-requirements)), switch to its **`nextjs-ssr-ssg`** branch, and create your working branch from there.
-> This starter is already a fresh `create-next-app` (App Router) project; build the app from scratch on
-> top of it.
+
+> **Starter:** use your repository created from the [rs-react-setup](https://github.com/rolling-scopes-school/rs-react-setup) template (see [Repository requirements](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/README.md#repository-requirements)), switch to its **`nextjs-ssr-ssg`** branch, and create your working branch from there. This starter is already a fresh `create-next-app` (App Router) project; build the app from scratch on top of it.
+
 > **Change from the old task:** there is **no migration** from a previous `api-queries` branch.
 
 ## 🧠 What you'll build
@@ -106,7 +106,7 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 
 ## Technical Requirements
 
-1. Work on a branch named `nextjs-ssr-ssg_{your-github-account}` created from the `nextjs-ssr-ssg` branch of your `rs-react-setup` repository; open your Pull Request into `nextjs-ssr-ssg` — never into `main`. See [Repository requirements](README.md#repository-requirements) for the full flow.
+1. Work on a branch named `nextjs-ssr-ssg_{your-github-account}` created from the `nextjs-ssr-ssg` branch of your `rs-react-setup` repository; open your Pull Request into `nextjs-ssr-ssg` — never into `main`. See [Repository requirements](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/README.md#repository-requirements) for the full flow.
 2. **Next.js App Router + TypeScript.** ESLint per Next defaults (this task is the Oxlint carve-out).
    **Playwright** is still required for E2E.
 3. Theme switching (if included) implemented by hand (React Context + optional `localStorage`); no `next-themes`.
@@ -124,10 +124,30 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 
 ## FAQ
 
-**Do I migrate my old app?** No — build fresh on this starter (it's already a `create-next-app` App Router project).
-**Do I translate API data?** No — localize UI and navigation only (texts, headings, labels).
-**Where should requests go?** Search results and item details → server (RSC with `searchParams` for the initial load, server actions for search and selection; see Features 9–10). Client data libraries (RTK Query / TanStack Query) are allowed only for extra client-side interactions beyond these requirements. Move as much as possible to the server.
-**When should a component be a server component?** Whenever it needs no state or hooks — better for performance and SEO.
-**How do I serve the CSV?** Build it on the server. A route handler can send it with proper headers (`Content-Type`, `Content-Disposition`); a server action returns the CSV string, and the client downloads it as a `Blob`.
-**What about external images?** Configure `images.remotePatterns` in `next.config`; avoid custom loaders unless strictly necessary.
-**Where to deploy?** Anywhere (Vercel, Netlify, GitHub Pages, …). Vercel integrates tightly with Next.js.
+### Do I migrate my old app?
+
+No — build fresh on this starter (it's already a `create-next-app` App Router project).
+
+### Do I translate API data?
+
+No — localize UI and navigation only (texts, headings, labels).
+
+### Where should requests go?
+
+Search results and item details → server (RSC with `searchParams` for the initial load, server actions for search and selection; see Features 9–10). Client data libraries (RTK Query / TanStack Query) are allowed only for extra client-side interactions beyond these requirements. Move as much as possible to the server.
+
+### When should a component be a server component?
+
+Whenever it needs no state or hooks — better for performance and SEO.
+
+### How do I serve the CSV?
+
+Build it on the server. A route handler can send it with proper headers (`Content-Type`, `Content-Disposition`); a server action returns the CSV string, and the client downloads it as a `Blob`.
+
+### What about external images?
+
+Configure `images.remotePatterns` in `next.config`; avoid custom loaders unless strictly necessary.
+
+### Where to deploy?
+
+Anywhere (Vercel, Netlify, GitHub Pages, …). Vercel integrates tightly with Next.js.

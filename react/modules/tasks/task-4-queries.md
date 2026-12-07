@@ -1,7 +1,8 @@
 # Task 4 — Data Queries (AI era)
 
 > Part of the revised React program. See the program rationale in [`react/.instructions/AI_ERA_PROGRAM.md`](https://github.com/rolling-scopes-school/tasks/blob/master/react/.instructions/AI_ERA_PROGRAM.md).
-> **Starter:** use your repository created from the [rs-react-setup](https://github.com/rolling-scopes-school/rs-react-setup) template (see [Repository requirements](README.md#repository-requirements)), switch to its **`queries`** branch, and create your working branch from there.
+
+> **Starter:** use your repository created from the [rs-react-setup](https://github.com/rolling-scopes-school/rs-react-setup) template (see [Repository requirements](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/README.md#repository-requirements)), switch to its **`queries`** branch, and create your working branch from there.
 
 ## 🧠 What you'll build
 
@@ -83,7 +84,7 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 
 ## Technical Requirements
 
-1. Work on a branch named `queries_{your-github-account}` created from the `queries` branch of your `rs-react-setup` repository; open your Pull Request into `queries` — never into `main`. See [Repository requirements](README.md#repository-requirements) for the full flow.
+1. Work on a branch named `queries_{your-github-account}` created from the `queries` branch of your `rs-react-setup` repository; open your Pull Request into `queries` — never into `main`. See [Repository requirements](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/README.md#repository-requirements) for the full flow.
 2. Stack: **Vite + React + TS + Oxlint + Oxfmt + Husky + Vitest + RTL + Playwright** + state library + query library.
 3. Keep a `CHANGELOG.md`.
 4. Deploy the app (e.g. GitHub Pages, Netlify, Vercel) and add the live link to the PR description.
@@ -100,6 +101,14 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 
 ## FAQ
 
-**RTK Query or TanStack Query?** Match your state library (Redux→RTK Query, Zustand→TanStack Query). Justify in `CHANGELOG.md`.
-**Invalidate vs refetch?** Refetch re-requests the current query; invalidate clears the cache so the next access refetches.
-**Can I use TanStack Query / Redux DevTools?** Yes — they aren't UI libraries.
+### RTK Query or TanStack Query?
+
+Match your state library (Redux→RTK Query, Zustand→TanStack Query). Justify in `CHANGELOG.md`.
+
+### Invalidate vs refetch?
+
+Refetch re-requests the current query; invalidate clears the cache so the next access refetches.
+
+### Can I use TanStack Query / Redux DevTools?
+
+Yes — they aren't UI libraries.
