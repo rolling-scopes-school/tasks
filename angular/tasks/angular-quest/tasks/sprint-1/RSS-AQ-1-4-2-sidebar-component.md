@@ -19,7 +19,7 @@ Implement `SidebarComponent` matching the dark-themed left navigation panel acro
   - `Admin / Moderation`
 - Supports optional grouped/collapsible sub-sections (as seen in the Moderation Gate and Quizzes mockups).
 - Uses the custom active menu highlight directive (`ActiveNavDirective` / `appActiveNav`) to highlight the currently selected item.
-- Includes a bottom promotional/motivational card (e.g., *"Master Angular"* / *"Keep going!"*) built with `CardComponent` / `ButtonComponent`.
+- Includes a bottom promotional/motivational card (e.g., _"Master Angular"_ / _"Keep going!"_) built with `CardComponent` / `ButtonComponent`.
 - Adapts cleanly on tablet/mobile viewports (drawer mode with backdrop and close action).
 
 ## References

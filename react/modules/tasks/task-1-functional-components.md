@@ -134,7 +134,6 @@ interface SavedLocation {
 - Class components other than the Error Boundary: **-50 each**.
 - Direct DOM manipulation inside components: **-50 each**.
 - Component libraries (MUI/AntD): **-100**.
-- Coverage below thresholds: statements <80% (≥70%): **-10**; <70% (≥50%): **-30**; all metrics <50%: **-50**.
 - Missing `CHANGELOG.md`: **-90**.
 - App not deployed: **-20**.
 
