@@ -2,7 +2,7 @@
 
 ## Description
 
-Implement `ButtonComponent` as a reusable, accessible atomic button supporting the visual styles and states shown across the Angular Quest mockups (e.g., *Continue Learning*, *Start Course*, *Submit Quiz*, *Approve*, *Reject*, *Cancel*, *View all*).
+Implement `ButtonComponent` as a reusable, accessible atomic button supporting the visual styles and states shown across the Angular Quest mockups (e.g., _Continue Learning_, _Start Course_, _Submit Quiz_, _Approve_, _Reject_, _Cancel_, _View all_).
 
 ## Acceptance Criteria
 
@@ -11,8 +11,8 @@ Implement `ButtonComponent` as a reusable, accessible atomic button supporting t
 - Supports strongly typed visual variants via `@Input()` / `input()`:
   - `primary` (solid indigo/blue accent)
   - `secondary` (dark surface with subtle border)
-  - `success` (green accent — e.g., *Approve* / *Next Question*)
-  - `danger` (red accent/outline — e.g., *Reject*)
+  - `success` (green accent — e.g., _Approve_ / _Next Question_)
+  - `danger` (red accent/outline — e.g., _Reject_)
   - `ghost` (transparent text/link-style action)
 - Supports size variants (`'sm' | 'md' | 'lg'`) and `fullWidth` boolean option.
 - Supports optional leading/trailing icon projection or icon input.
