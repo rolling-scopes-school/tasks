@@ -50,6 +50,6 @@ Verify the application layout across the following target viewports using [Chrom
 
 - **Mobile:** `375px`
 - **Tablet:** `768px`
-- **Desktop:** `1440px` / `1920px`
+- **Desktop:** `1440px`
 
 Ensure there is no horizontal overflow, overlapping text, or broken layout at any viewport width.

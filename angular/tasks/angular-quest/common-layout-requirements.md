@@ -3,7 +3,7 @@
 These requirements apply to all tasks focused on layout, shell, and atomic UI component implementation.
 
 - Use semantically appropriate HTML tags (`<header>`, `<aside>`, `<nav>`, `<main>`, `<section>`, `<button>`, `<article>`) for each section. Using only `<div>` elements is grounds for a score reduction.
-- Match the dark-theme UI mockups across target breakpoints (`375px`, `768px`, and `1440px` / `1920px`).
+- Match the dark-theme UI mockups across target breakpoints (`375px`, `768px`, and `1440px`).
 - The layout must not break at any viewport width from `375px` and above.
 - Resize fluidly between breakpoints without layout breakage, overlapping elements, or clipped text.
 - Avoid horizontal page scrollbars and unnecessary internal section scrollbars.
