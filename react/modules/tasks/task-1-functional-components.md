@@ -118,7 +118,6 @@ interface SavedLocation {
 
 - Vitest + RTL tests for components, the custom hook, and the reducer.
 - All external calls are **mocked** (Vitest mocks or MSW); no real network in tests.
-- **≥80% statement** coverage; branch/function/line ≥50%.
 
 ## Technical Requirements
 
@@ -134,7 +133,6 @@ interface SavedLocation {
 - Class components other than the Error Boundary: **-50 each**.
 - Direct DOM manipulation inside components: **-50 each**.
 - Component libraries (MUI/AntD): **-100**.
-- Coverage below thresholds: statements <80% (≥70%): **-10**; <70% (≥50%): **-30**; all metrics <50%: **-50**.
 - Missing `CHANGELOG.md`: **-90**.
 - App not deployed: **-20**.
 
