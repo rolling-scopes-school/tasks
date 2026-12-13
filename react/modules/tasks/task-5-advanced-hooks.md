@@ -102,6 +102,7 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 - TypeScript not used: **-95** · each `any`: **-20** · each `ts-ignore`: **-20**.
 - Centering the task on `useMemo`/`useCallback`/`React.memo` instead of the listed hooks: **-20**.
 - Direct DOM manipulation outside justified refs/portals: **-50 each**. · Component libraries (MUI/AntD, including headless libraries such as Radix/Headless UI): **-100**.
+- Coverage below thresholds: statements <80% (≥70%): **-10**; <70% (≥50%): **-30**; all <50%: **-50**.
 - No E2E (Playwright) tests: **-30**.
 - Missing `CHANGELOG.md`: **-90**.
 - App not deployed: **-20**.

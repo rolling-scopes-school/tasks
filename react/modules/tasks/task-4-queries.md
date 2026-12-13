@@ -94,6 +94,7 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 - TypeScript not used: **-95** · each `any`: **-20** · each `ts-ignore`: **-20**.
 - Each API call not made through the chosen query library: **-10 each**.
 - Direct DOM manipulation: **-50 each**. · Component libraries (MUI/AntD): **-100**.
+- Coverage below thresholds: statements <80% (≥70%): **-10**; <70% (≥50%): **-30**; all <50%: **-50**.
 - No E2E (Playwright) tests: **-30**.
 - Missing `CHANGELOG.md`: **-90**.
 - App not deployed: **-20**.
