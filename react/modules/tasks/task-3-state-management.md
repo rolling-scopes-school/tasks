@@ -99,7 +99,6 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 - Direct state mutation in the store: **-20 each**.
 - Direct DOM manipulation (except theme attribute toggling in `useEffect`): **-50 each**.
 - Component libraries (MUI/AntD): **-100**.
-- Coverage below thresholds: statements <80% (≥70%): **-10**; <70% (≥50%): **-30**; all <50%: **-50**.
 - No E2E (Playwright) tests: **-30**.
 - Missing `CHANGELOG.md`: **-90**.
 - App not deployed: **-20**.
