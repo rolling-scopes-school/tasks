@@ -2,18 +2,17 @@
 
 ## Description
 
-Create a preview/showcase page rendered inside `AppLayoutComponent` so reviewers can inspect and interact with all Sprint 1 components, pipe, and directive in one place.
+Create a preview/showcase page rendered inside `AppLayoutComponent` so reviewers can inspect and interact with all Sprint 1 components in one place.
 
 ## Acceptance Criteria
 
 - Rendered inside `AppLayoutComponent` (alongside `SidebarComponent` and `HeaderComponent`).
-- Displays interactive examples of:
-  - `CardComponent` (default, header/footer slots, interactive hover, selected/active state)
-  - `ButtonComponent` (all variants: `primary`, `secondary`, `success`, `danger`, `ghost`; sizes: `sm`, `md`, `lg`; `disabled` and `loading` states)
-  - `BadgeComponent` (all status pills, technology/topic tags, and numeric counters)
-  - `TruncatePipe` (demonstrating short text, truncated long descriptions with default and custom suffixes)
-  - `ActiveNavDirective` (clicking items in `SidebarComponent` visibly switches the active highlight)
-- Uses realistic **Angular Quest** mock content (e.g., Angular topic cards, sample community tasks, mock user profile).
+- Displays examples of all Sprint 1 components:
+  - `ButtonComponent` (include one button as a usage example and demonstrate one additional state, such as `disabled` or `loading`);
+  - `SidebarComponent`, `SidebarNavComponent`, `SidebarNavItemComponent`, and `SidebarMotivationalCardComponent` in desktop and responsive states;
+  - `HeaderComponent`, `HeaderBrandComponent`, `HeaderSearchComponent`, `HeaderActionsComponent`, and `HeaderUserProfileComponent`;
+  - `FooterComponent` with team, GitHub, year, and course information.
+- Uses realistic **Angular Quest** mock content (e.g., static course and community task examples, mock user profile).
 
 ## References
 
