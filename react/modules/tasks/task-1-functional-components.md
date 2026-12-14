@@ -118,7 +118,6 @@ interface SavedLocation {
 
 - Vitest + RTL tests for components, the custom hook, and the reducer.
 - All external calls are **mocked** (Vitest mocks or MSW); no real network in tests.
-- **≥80% statement** coverage; branch/function/line ≥50%.
 
 ## Technical Requirements
 
