@@ -91,6 +91,57 @@ Work for this sprint should follow the common project rules:
 - (6 points) Global semantic HTML, keyboard accessibility, and responsive layout validation across target breakpoints without horizontal overflow or layout breakage. [RSS-AQ-1-7-2](./tasks/sprint-1/RSS-AQ-1-7-2-global-semantic-validation.md)
 - (4 points) Favicon and page title (`Angular Quest`) are added to the application.
 
+## Knowledge Check
+
+<details>
+<summary> Questions (Self-review)</summary>
+
+Use these questions to self-check understanding of the Angular topics used in Sprint 1. This section is an informational
+study aid and is not a scored task.
+
+1. What is Angular and which application patterns is it designed for?
+2. What is a standalone Angular component and how does it differ from a component declared in an NgModule?
+3. What role does the Angular component decorator play?
+4. What is the relationship between a component class, template, styles, and selector?
+5. What is the difference between a container (smart) component and a presentational (dumb) component?
+6. When is component composition preferable to placing all markup in one component?
+7. What is Angular content projection and for which reusable containers is it useful?
+8. How does `<ng-content>` allow a parent component to provide markup to a child component?
+9. What is a projected slot and how can named projection be used?
+10. What purpose do Angular inputs serve?
+11. How can the `@Input()` decorator be used to receive data from a parent component?
+12. What is a signal input and how is it created with `input()` or `input.required()`?
+13. How are signal input values read in a component template and TypeScript class?
+14. What purpose do Angular outputs serve?
+15. How can `@Output()` and `EventEmitter` notify a parent component?
+16. What is a signal output and how is it created with `output()`?
+17. Why can a child component emit an event instead of changing parent state directly?
+18. What is the difference between `@Input()`/`@Output()` and signal inputs/outputs?
+19. Why should public component APIs use strongly typed values instead of `any`?
+20. How can `@for` be used to render a list of navigation items?
+21. How does `track` improve rendering and reconciliation of an `@for` block?
+22. How can `@if` and `@else` render markup conditionally in a template?
+23. How can `@if` be used to render an accordion only when a parent item has children?
+24. What is a signal and what problem does Angular's signal API solve?
+25. How can `signal()` store and update a local boolean state?
+26. How is a signal value read and updated in a component?
+27. How can a signal represent the expanded state of an accordion item?
+28. What is Angular Material and why might it be used for UI components?
+29. Which Angular Material features can be useful for layout?
+30. How should Angular Material be combined with project-specific SCSS design tokens?
+31. What is a reusable atomic component?
+32. What is the difference between a button component, a layout component, and a business feature component?
+33. When should component logic remain inside a presentational component and when should it be emitted to a parent?
+34. What is the purpose of strict TypeScript configuration and strict templates?
+35. How do interfaces and unions improve the public APIs of components?
+36. What role does ESLint play in an Angular project?
+37. What role does Prettier play in keeping Angular HTML, TypeScript, and SCSS consistent?
+38. What purpose does a Husky pre-commit hook serve?
+39. Which verification should be used to confirm that unit tests are configured and runnable?
+40. Why should components be designed independently with clear inputs, outputs, and responsibilities?
+
+</details>
+
 ## Penalties
 
 - The submitted cross-check link is not valid or is not a Pull Request link: **-20 points**

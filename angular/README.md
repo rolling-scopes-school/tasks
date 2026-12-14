@@ -4,7 +4,7 @@ This course is designed for developers who already have solid experience with Ja
 
 The course lasts **12 weeks** and requires approximately **20–40 hours of study per week**.
 
-All webinars are recorded and available on our [YouTube](https://youtube.com/c/rollingscopesschool).
+All webinars are recorded and available on our [YouTube](https://www.youtube.com/@RSSchool).
 
 ---
 
@@ -59,41 +59,33 @@ After successfully completing the team task and passing the Angular interview, y
 
 ## Course Roadmap
 
-### Day 1 (27.04.2026) — Angular Intro
+### Sprint 1 (14.12.2026 – 27.12.2026)
 
-- Course kickoff — overview of the program, prerequisites, and tools
+- [Sprint_1 task](tasks/angular-quest/sprint-1.md)
 
-### Week 1 (28.04.2026 – 04.05.2026) — Angular Intro Task
+### Sprint 2 (28.12.2026 – 10.01.2027)
 
-- [Angular Intro Task](tasks/angular-intro-task/README.md)
+- [Sprint_2 task](TBD)
+- [Cross-interview](TBD)
 
-> Complete the intro task to be eligible to apply for a mentor.
+### Sprint 3 (11.01.2027 – 24.01.2027)
 
-### Week 2 (05.05.2026 – 11.05.2026) — Find a Mentor & Team
+- [Sprint_3 task](TBD)
+- [Cross-interview](TBD)
+- [Cross-interview with Mentor](TBD)
 
-- [Find a Mentor](tasks/find-mentor/README.md)
+### Sprint 4 (25.01.2027 – 07.02.2027)
 
-> Use this week to find a mentor and form a team for the team task.
+- [Sprint_4 task](TBD)
+- [Cross-interview](TBD)
 
-### Weeks 3–9 — Team Task
+### Sprint 5 (08.02.2027 – 21.02.2027)
 
-- [Angular Team Task](tasks/angular-team-task/README.md)
+- [Sprint_5 task](TBD)
+- [Cross-interview](TBD)
+-
+- ### Sprint 6 (22.02.2027 – 07.03.2027)
 
-### Week 10 — Presentation
-
-- Present your team project to mentors and peers.
-
-### Weeks 11–12 — Angular Interview Preparation & Interview
-
-- [Angular Interview Questions](modules/interview/questions-ENG.md)
-
-> After successfully completing the team task and passing the Angular interview, you will receive a **certificate of course completion**.
-
-## Communication
-
-**Where can I ask questions and communicate with others?**
-You can ask questions and interact with others in our course Discord channel: [Discord](https://discord.gg/PBYW4ZvKSE)
-
-## For Mentors
-
-- [Mentoring Documentation for Angular Course](./mentoring/README.md)
+- [Sprint_6 task](TBD)
+- [Cross-interview](TBD)
+- [Final interview with Mentor](TBD)
