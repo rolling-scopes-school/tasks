@@ -1,13 +1,13 @@
 # Angular Quest — Sprint 1: UI Kit & Base Layout (Layouts & Atomic Components)
 
-Total: **300 points**
+Total: **460 points**
 
 ## Goal
 
-- Set up the Angular project repository, tooling (TypeScript strict mode, ESLint, Prettier, Husky), and SCSS design tokens based on the dark-theme mockups.
-- Implement the main application shell (`AppLayout`) with the navigation sidebar (`SidebarComponent`) and top header with user profile (`HeaderComponent`).
-- Build reusable atomic UI components (`CardComponent`, `ButtonComponent`, `BadgeComponent`) following the visual design in the mockups.
-- Implement a custom text-truncation pipe (`TruncatePipe`) and a custom directive for highlighting active navigation items in the sidebar.
+- Set up the Angular project repository, tooling (TypeScript strict mode, ESLint, Prettier, Husky, testing), and SCSS design tokens.
+- Implement the main application shell (`AppLayout`) with the navigation sidebar (`SidebarComponent`), top header (`HeaderComponent`), and team footer (`FooterComponent`).
+- Build reusable atomic UI components (`ButtonComponent` and sidebar navigation components) following the visual design in the mockups.
+- Implement the base sidebar with local active-state highlighting.
 
 ## Common Requirements
 
@@ -28,8 +28,6 @@ Work for this sprint should follow the common project rules:
   - [Quizzes & Tests](./tasks/assets/mockup-quiz.png)
   - [Community Tasks & Moderation Gate](./tasks/assets/mockup-moderation-gate.png)
 
-- **Project Assets:** [folder: tasks/assets](./tasks/assets)
-
 <details>
 <summary>Preview UI & Architecture Schemas</summary>
 
@@ -46,7 +44,7 @@ Work for this sprint should follow the common project rules:
 > **Note on Backend Integration & Mock Data**
 >
 > - Backend integration (Firebase Auth, Firestore, real API calls) is strictly out of scope for this sprint and must not be implemented yet.
-> - Use static mock data (e.g., mock user profile, navigation items, sample cards, badges, and long text strings) to populate the header, sidebar, and UI kit preview.
+> - Use static mock data (e.g., mock user profile, navigation items, buttons) to populate the header, sidebar, and UI kit preview.
 > - You are welcome to define TypeScript interfaces for `User`, `Role`, `NavItem`, `Topic`, and `Task` now to ease the transition to real data in future sprints.
 
 ## Repository Setup (25 points)
@@ -55,39 +53,41 @@ Work for this sprint should follow the common project rules:
 - (10 points) Set up a clear and organized Angular folder structure (`core/`, `shared/`, `layouts/`, `features/`, `styles/`) ensuring a maintainable and scalable codebase. [RSS-AQ-1-1-2](./tasks/sprint-1/RSS-AQ-1-1-2-folder-structure.md)
 - (5 points) Create a pull request template with a clear structure for describing proposed changes, screenshots, and the rationale behind them. [RSS-AQ-1-1-3](./tasks/sprint-1/RSS-AQ-1-1-3-pull-request-template.md)
 
-## Development Environment Configuration (35 points)
+## Development Environment Configuration (45 points)
 
 - (10 points) Configure TypeScript in strict mode (`strict: true`, `noImplicitAny`, `strictTemplates`) to enforce strong typing and improve code quality throughout the project. [RSS-AQ-1-2-1](./tasks/sprint-1/RSS-AQ-1-2-1-typescript-config.md)
 - (5 points) Set up ESLint (with `@angular-eslint`) to enforce consistent Angular and TypeScript coding styles and identify potential issues in the codebase. [RSS-AQ-1-2-2](./tasks/sprint-1/RSS-AQ-1-2-2-eslint-setup.md)
 - (5 points) Configure Prettier to automatically format TypeScript, HTML, and SCSS files, ensuring a consistent and readable code style. [RSS-AQ-1-2-3](./tasks/sprint-1/RSS-AQ-1-2-3-prettier-config.md)
 - (5 points) Initialize Husky to manage Git hooks, automating tasks such as code formatting and linting checks during the commit process. [RSS-AQ-1-2-4](./tasks/sprint-1/RSS-AQ-1-2-4-husky-git-hooks.md)
-- (10 points) Add and configure SCSS design tokens (dark-theme surfaces, borders, accent colors, status colors, typography, spacing, border radii, breakpoints) and shared style utilities matching the mockups. [RSS-AQ-1-2-5](./tasks/sprint-1/RSS-AQ-1-2-5-scss-design-tokens.md)
+- (10 points) Add and configure SCSS design tokens and shared style utilities. [RSS-AQ-1-2-5](./tasks/sprint-1/RSS-AQ-1-2-5-scss-design-tokens.md)
+- (10 points) Set up and configure the Angular test environment and add a script for running unit tests, including at least one working smoke test. [RSS-AQ-1-2-6](./tasks/sprint-1/RSS-AQ-1-2-6-test-environment.md)
 
 ## Development Scripts (10 points)
 
 - (5 points) Create a script for running ESLint across the codebase, enabling quick and efficient identification of coding style issues and potential errors. [RSS-AQ-1-3-1](./tasks/sprint-1/RSS-AQ-1-3-1-eslint-script.md)
 - (5 points) Create a script for running Prettier across the codebase, simplifying code formatting and ensuring uniform code style. [RSS-AQ-1-3-2](./tasks/sprint-1/RSS-AQ-1-3-2-prettier-script.md)
 
-## Application Shell & Base Layout (80 points)
+## Application Shell & Base Layout (120 points)
 
-- (15 points) Implement the main application shell layout (`AppLayoutComponent`) combining the navigation sidebar, top header bar, and scrollable main content workspace with responsive grid behavior. [RSS-AQ-1-4-1](./tasks/sprint-1/RSS-AQ-1-4-1-app-shell-layout.md)
-- (30 points) Implement `SidebarComponent` featuring the application logo/brand header, primary navigation sections (`Dashboard`, `Topics`, `Quizzes`, `Practice Lab`, `Tasks`, `Community`, `Profile`, `Admin / Moderation`) with icons, optional collapsible sub-navigation, bottom motivational card, and responsive mobile drawer/collapse behavior. [RSS-AQ-1-4-2](./tasks/sprint-1/RSS-AQ-1-4-2-sidebar-component.md)
-- (35 points) Implement `HeaderComponent` featuring the global search input (with keyboard shortcut hint), notification icon with unread counter badge, theme toggle button, and user profile block (avatar or initials fallback, display name, role subtitle such as `Student` / `Mentor`, and dropdown trigger) populated with mock user data. [RSS-AQ-1-4-3](./tasks/sprint-1/RSS-AQ-1-4-3-header-component.md)
+- (30 points) Implement the main application shell layout (`AppLayoutComponent`) combining the navigation sidebar, top header bar, and scrollable main content workspace with responsive grid behavior. [RSS-AQ-1-4-1](./tasks/sprint-1/RSS-AQ-1-4-1-app-shell-layout.md)
+- (30 points) Implement `SidebarComponent` as the container for the always-open navigation panel, composing the sidebar navigation and motivational card components and adapting responsively. [RSS-AQ-1-4-2](./tasks/sprint-1/RSS-AQ-1-4-2-sidebar-component.md)
+- (30 points) Implement `HeaderComponent` as the container that composes the header brand, search, utility actions, and user profile components. [RSS-AQ-1-4-3](./tasks/sprint-1/RSS-AQ-1-4-3-header-component.md)
+- (30 points) Implement `FooterComponent` displaying the team name, team GitHub link, year, and course name. [RSS-AQ-1-4-4](./tasks/sprint-1/RSS-AQ-1-4-4-footer-component.md)
 
-## Atomic UI Components (90 points)
+## Atomic UI Components (240 points)
 
-- (30 points) Implement `CardComponent` as a reusable dark-surface container matching the mockups, supporting content projection slots (header, body, footer), optional title/subtitle/icon inputs, and interactive hover/selected border states. [RSS-AQ-1-5-1](./tasks/sprint-1/RSS-AQ-1-5-1-card-component.md)
-- (30 points) Implement `ButtonComponent` supporting visual variants (`primary`, `secondary`, `success`, `danger`, `ghost`), sizes (`sm`, `md`, `lg`), optional leading/trailing icons, full-width option, and `disabled` / `loading` states. [RSS-AQ-1-5-2](./tasks/sprint-1/RSS-AQ-1-5-2-button-component.md)
-- (30 points) Implement `BadgeComponent` supporting status pills (`pending`, `approved` / `completed`, `in-progress`, `rejected`, `neutral`), topic/technology tags (e.g., `TypeScript`, `HTML`, `Components`, difficulty levels), and numeric counter badges (e.g., notification counts and tab counters). [RSS-AQ-1-5-3](./tasks/sprint-1/RSS-AQ-1-5-3-badge-component.md)
-
-## Custom Pipes & Directives (40 points)
-
-- (20 points) Implement `TruncatePipe` (`truncate`) to shorten long text strings to a configurable character limit with a customizable suffix (default `...`), safely handling empty/short strings and used in card descriptions and navigation previews to prevent text overflow. [RSS-AQ-1-6-1](./tasks/sprint-1/RSS-AQ-1-6-1-truncate-pipe.md)
-- (20 points) Implement a custom active sidebar menu highlight directive (`ActiveNavDirective` / `appActiveNav`) to visually highlight active menu items in `SidebarComponent` (applying active accent background, indicator border, and `aria-current="page"`). [RSS-AQ-1-6-2](./tasks/sprint-1/RSS-AQ-1-6-2-active-nav-directive.md)
+- (30 points) Implement `ButtonComponent` supporting visual variants (`primary`, `secondary`, `success`, `danger`, `ghost`), sizes (`sm`, `md`, `lg`), optional leading/trailing icons, full-width option, and `disabled` / `loading` states. [RSS-AQ-1-5-1](./tasks/sprint-1/RSS-AQ-1-5-1-button-component.md)
+- (30 points) Implement `SidebarNavComponent` with typed primary navigation groups and items for `Dashboard`, `Topics`, `Quizzes`, `Practice Lab`, `Tasks`, `Community`, `Profile`, and `Admin / Moderation`. [RSS-AQ-1-5-2](./tasks/sprint-1/RSS-AQ-1-5-2-sidebar-nav-component.md)
+- (30 points) Implement `SidebarNavItemComponent` for one navigation item, including icon, label, active state, and optional collapsible sub-navigation. [RSS-AQ-1-5-3](./tasks/sprint-1/RSS-AQ-1-5-3-sidebar-nav-item-component.md)
+- (30 points) Implement `SidebarMotivationalCardComponent` for the promotional card at the bottom of the sidebar using a container and `ButtonComponent`. [RSS-AQ-1-5-4](./tasks/sprint-1/RSS-AQ-1-5-4-sidebar-motivational-card-component.md)
+- (30 points) Implement `HeaderBrandComponent` displaying the Angular shield logo, application name, and optional tagline. [RSS-AQ-1-5-5](./tasks/sprint-1/RSS-AQ-1-5-5-header-brand-component.md)
+- (30 points) Implement `HeaderSearchComponent` with a typed search input; search logic is out of scope. [RSS-AQ-1-5-6](./tasks/sprint-1/RSS-AQ-1-5-6-header-search-component.md)
+- (30 points) Implement `HeaderActionsComponent` with a theme-toggle control and typed output for user actions. [RSS-AQ-1-5-7](./tasks/sprint-1/RSS-AQ-1-5-7-header-actions-component.md)
+- (30 points) Implement `HeaderUserProfileComponent` with avatar/initials fallback, display name, role, and dropdown trigger. [RSS-AQ-1-5-8](./tasks/sprint-1/RSS-AQ-1-5-8-header-user-profile-component.md)
 
 ## Global Layout Verification (20 points)
 
-- (10 points) Implement a UI Kit showcase / placeholder Dashboard view inside the application shell demonstrating all atomic components (`CardComponent`, `ButtonComponent`, `BadgeComponent`), `TruncatePipe`, and active sidebar navigation highlighting across their visual states. [RSS-AQ-1-7-1](./tasks/sprint-1/RSS-AQ-1-7-1-ui-kit-showcase.md)
+- (10 points) Implement a UI Kit showcase / placeholder Dashboard view inside the application shell demonstrating all Sprint 1 atomic components (`ButtonComponent`, sidebar/header components, motivational card, and footer) and their visual states. [RSS-AQ-1-7-1](./tasks/sprint-1/RSS-AQ-1-7-1-ui-kit-showcase.md)
 - (6 points) Global semantic HTML, keyboard accessibility, and responsive layout validation across target breakpoints without horizontal overflow or layout breakage. [RSS-AQ-1-7-2](./tasks/sprint-1/RSS-AQ-1-7-2-global-semantic-validation.md)
 - (4 points) Favicon and page title (`Angular Quest`) are added to the application.
 
@@ -144,11 +144,10 @@ study aid and is not a scored task.
 
 ## Penalties
 
-- The submitted cross-check link is not valid or is not a Pull Request link: **-20 points**
 - Changes were made after the deadline: **-40 points**
 - Main/base branch is named incorrectly (not following repository workflow guidelines): **-20 points**
-- The submitted Cross-Check Pull Request has been merged into the target branch: **-30 points**
-- Failure to follow the branching strategy (e.g., implementing all tasks directly in a single branch without separate task branches): **-50 points**
+- Failure to follow the branching strategy (e.g., implementing all tasks directly in a single branch without separate task branches): **-50
+  points**
 - Prohibited libraries listed in the requirements are used: **-200 points**
 - The entire layout or individual layout blocks are implemented using images: **-90 points**
 - `console.log` calls are present in the code: **-10 points per unique log, up to -30 points total**
