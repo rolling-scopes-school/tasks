@@ -83,8 +83,8 @@ After successfully completing the team task and passing the Angular interview, y
 
 - [Sprint_5 task](TBD)
 - [Cross-interview](TBD)
--
-- ### Sprint 6 (22.02.2027 – 07.03.2027)
+
+### Sprint 6 (22.02.2027 – 07.03.2027)
 
 - [Sprint_6 task](TBD)
 - [Cross-interview](TBD)
