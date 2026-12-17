@@ -14,6 +14,7 @@ For an example of how this component can be used, see below:
 
 For an example of the component structure, see below:
 
+<!-- prettier-ignore -->
 ```html
 <div class="header-brand">
   <img class="header-brand__logo" src="assets/angular-logo.svg" alt="" />

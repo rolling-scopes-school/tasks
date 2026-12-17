@@ -8,6 +8,7 @@ The structure and examples below are recommendations that illustrate one way to 
 
 For an example of how this component can be used with `@Input()` properties, see below:
 
+<!-- prettier-ignore -->
 ```html
 @if (item.children?.length) {
 <button
