@@ -50,7 +50,7 @@ Without understanding how React renders and reconciles component trees, optimiza
 
 ---
 
-### Step 2. Preliminary Mentor Review of the Report, PR Structure, and Penalty Criteria (may be conducted before the meeting or in parallel with Steps 3–5 while the student demonstrates the application, answers questions, and performs live coding)
+### Step 2. Preliminary Mentor Review of the Report, PR Structure, and Review Checklist (might be conducted before the meeting or in parallel with Steps 3–5 while the student demonstrates the application, answers questions, and performs live coding)
 
 - **PR review:** The mentor checks the Pull Request structure in the repository (work in a separate `performance` branch, commits, absence of conflicts, and no unrelated changes that break functionality). Ideally, each optimization should be submitted as a separate commit.
 - **`PERFORMANCE.md` report review:** Verify that it contains baseline measurements for four interactions (sorting, search, changing the year, and toggling columns) with commit / render duration and flame-chart screenshots, final measurements for the same interactions, and a summary table with the calculated **percentage improvement** for each metric. Check whether percentages were calculated correctly.
@@ -65,15 +65,14 @@ Without understanding how React renders and reconciles component trees, optimiza
   - **40 points** — Step 1 (theoretical questions);
   - **40 points** — Step 4 (code review and in-depth project discussion);
   - **20 points** — Step 5 (live coding).
-- Penalties from the checklist below are applied in addition to the block scores.
 - The final score cannot be lower than **0** or higher than **100**.
 
-#### Mentor Project Review Checklist and Penalty System
+#### Mentor Project Review Checklist
 
 - [ ] **PR and branch:** The work is completed in a separate `performance` branch based on the provided starter repository. The Pull Request is correctly formatted, and the application remains fully functional after optimization (sorting, search, changing year, and toggling columns).
-- [ ] **Performance report (`PERFORMANCE.md`):** The report includes baseline and final measurements, screenshots, and a summary table with calculated percentage improvements. _(Penalty: -100 points if `PERFORMANCE.md` is missing)_.
-- [ ] **AI documentation (`CHANGELOG.md`):** The journal records every architectural decision and explains each optimization with profiler data, plus briefly describes AI usage without disclosing sensitive data. _(Penalty: -90 points if `CHANGELOG.md` is missing)_.
-- [ ] **Automatic memoization ban:** React Compiler and similar automatic memoization tools are absent. _(Penalty: -50 points if used)_.
+- [ ] **Performance report (`PERFORMANCE.md`):** The report includes baseline and final measurements, screenshots, and a summary table with calculated percentage improvements.
+- [ ] **AI documentation (`CHANGELOG.md`):** The journal records every architectural decision and explains each optimization with profiler data, plus briefly describes AI usage without disclosing sensitive data.
+- [ ] **Automatic memoization ban:** React Compiler and similar automatic memoization tools are absent.
 - [ ] **Justified memoization:** `useMemo`, `useCallback`, and `React.memo` are used only where the profiler revealed a real cost, rather than everywhere. Dependency arrays are correct, and memoization is not broken by new objects / functions passed in props.
 - [ ] **List keys:** Every list and table uses stable, unique keys (no array indexes or random values).
 - [ ] **Virtualization:** The country-card list is virtualized (`react-window`, `react-virtualized`, or a custom implementation). The DOM-node count is substantially reduced, scrolling works correctly, and card height is recalculated when columns are toggled.

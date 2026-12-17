@@ -45,7 +45,7 @@ Without understanding client-side routing, it is impossible to build a predictab
 
 ---
 
-### Step 2. Preliminary Mentor Review of Deployment, PR Structure, and Penalty Criteria (may be conducted before the meeting or in parallel with Steps 3–5 while the student demonstrates the application, answers questions, and performs live coding)
+### Step 2. Preliminary Mentor Review of Deployment, PR Structure, and Check list (might be conducted before the meeting or in parallel with Steps 3–5 while the student demonstrates the application, answers questions, and performs live coding)
 
 - **Deployment and PR review:** The mentor opens the deployed live version of the application and checks direct navigation to nested URLs and page refreshes, as well as the Pull Request structure in the repository (work in a separate branch, commits, and absence of conflicts).
 - **Documentation review:** Check `CHANGELOG.md` for a chronological record of development decisions and architectural branches: router choice (React Router or TanStack Router), React Router mode (data or declarative), URL schema for pagination and details, and the scope and structure of E2E tests. Also check for a brief description of AI-assistant usage that does not disclose sensitive data.
@@ -58,20 +58,19 @@ Without understanding client-side routing, it is impossible to build a predictab
   - **40 points** — Step 1 (theoretical questions);
   - **40 points** — Step 4 (code review and in-depth project discussion);
   - **20 points** — Step 5 (live coding).
-- Penalties from the checklist below are applied in addition to the score blocks.
 - The final score cannot be lower than **0** or higher than **100**.
 
-#### Mentor Project Review Checklist and Penalty System
+#### Mentor Project Review Checklist
 
-- [ ] **Deployment and PR:** The application is deployed (live version), the Pull Request is correctly formatted, and the working branch is up to date with the repository's target branch. _(Penalty: -20 points if the deployment is missing)_.
-- [ ] **AI documentation (`CHANGELOG.md`):** The journal records architectural decisions (router choice, mode, URL schema, and E2E strategy) and briefly describes AI usage without disclosing sensitive data. _(Penalty: -90 points if `CHANGELOG.md` is missing)_.
-- [ ] **UI library ban:** MUI, Ant Design, and similar libraries are not used. The code is written from scratch. _(Penalty: -100 points if they are used)_.
-- [ ] **Component architectural cleanliness:** Only functional components are used; class components are not required for this task. _(Penalty: -50 points for each class component)_.
-- [ ] **Ban on DOM manipulation and bypassing the router:** Direct DOM manipulation (`document.getElementById`, `querySelector`, and so on) and navigation that bypasses the router (`window.location.href = ...`) are prohibited. _(Penalty: -50 points for each occurrence)_.
-- [ ] **TypeScript is required:** The project is implemented using TypeScript. _(Penalty: -95 points if TypeScript is missing)_.
-- [ ] **TypeScript strictness:** The `any` type and ignoring directives such as `@ts-ignore` are prohibited. _(Penalty: -20 points for each `any` or `@ts-ignore`)_.
-- [ ] **Test coverage metrics (Vitest + RTL):** Statements ≥ 80%, branches/functions/lines ≥ 50%. _(Penalties: statements 70–79%: -10; statements 50–69%: -30; every metric below 50%: -50)_.
-- [ ] **E2E tests (Playwright):** Specs in the `e2e/` folder cover pagination, opening and closing details, search, and the 404 page. Tests run against the built application (`pnpm build && pnpm preview`) and pass in headless mode. _(Penalty: -30 points if E2E tests are missing)_.
+- [ ] **Deployment and PR:** The application is deployed (live version), the Pull Request is correctly formatted, and the working branch is up to date with the repository's target branch.
+- [ ] **AI documentation (`CHANGELOG.md`):** The journal records architectural decisions (router choice, mode, URL schema, and E2E strategy) and briefly describes AI usage without disclosing sensitive data.
+- [ ] **UI library ban:** MUI, Ant Design, and similar libraries are not used. The code is written from scratch.
+- [ ] **Component architectural cleanliness:** Only functional components are used; class components are not required for this task.
+- [ ] **Ban on DOM manipulation and bypassing the router:** Direct DOM manipulation (`document.getElementById`, `querySelector`, and so on) and navigation that bypasses the router (`window.location.href = ...`) are prohibited.
+- [ ] **TypeScript is required:** The project is implemented using TypeScript.
+- [ ] **TypeScript strictness:** The `any` type and ignoring directives such as `@ts-ignore` are prohibited.
+- [ ] **Test coverage metrics (Vitest + RTL):** Statements ≥ 80%, branches/functions/lines ≥ 50%.
+- [ ] **E2E tests (Playwright):** Specs in the `e2e/` folder cover pagination, opening and closing details, search, and the 404 page. Tests run against the built application (`pnpm build && pnpm preview`) and pass in headless mode.
 - [ ] **Quality tooling:** Oxlint, Oxfmt, and Husky are configured for automated pre-commit checks.
 - [ ] **URL synchronization:** The page number is always present in the URL (including `?page=1` by default), changing search resets the page to 1, and the 404 page works on localhost.
 

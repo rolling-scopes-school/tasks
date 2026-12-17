@@ -4,6 +4,12 @@
 
 > **Starter:** use your repository created from the [rs-react-setup](https://github.com/rolling-scopes-school/rs-react-setup) template (see [Repository requirements](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/README.md#repository-requirements)), switch to its **`functional-components`** branch, and create your working branch from there.
 
+> **Pilot notice.** This course is running in this AI-era format for the **first time**. Tasks,
+> templates and AI harnesses are new and may still contain rough edges. Please leave feedback and
+> report any issue you hit for **each task** (confusing wording, broken links, template bugs, AI
+> assistant quirks, etc.) via this form: **<https://forms.gle/KSnW2ST7XPtAS2PE6>**. Your reports
+> directly shape fixes for the next cohort.
+
 ## 🧠 What you'll build
 
 A **Weather dashboard**: search for a city, show its current weather, and keep a list of saved

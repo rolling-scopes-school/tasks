@@ -48,7 +48,7 @@ Reusable components with clean APIs, correct focus management, and ARIA markup r
 
 ---
 
-### Step 2. Preliminary Mentor Review of Deployment, PR Structure, and Penalty Criteria (may be conducted before the meeting or in parallel with Steps 3–5 while the student demonstrates the application, answers questions, and performs live coding)
+### Step 2. Preliminary Mentor Review of Deployment, PR Structure, and Review Checklist (might be conducted before the meeting or in parallel with Steps 3–5 while the student demonstrates the application, answers questions, and performs live coding)
 
 - **Deployment and PR review:** The mentor opens the deployed live version of the showcase page and reviews the Pull Request structure in the repository (work in a separate branch, commits, and absence of conflicts).
 - **Accessibility review:** The mentor navigates the showcase page using only the keyboard (Tab, arrow keys, Enter, Escape) and, where possible, inspects it through the DevTools Accessibility tab or Lighthouse.
@@ -62,20 +62,19 @@ Reusable components with clean APIs, correct focus management, and ARIA markup r
   - **40 points** — Step 1 (theoretical questions);
   - **40 points** — Step 4 (code review and in-depth project discussion);
   - **20 points** — Step 5 (live coding).
-- Penalties from the checklist below are applied in addition to the block scores.
 - The final score cannot be lower than **0** or higher than **100**.
 
-#### Mentor Project Review Checklist and Penalty System
+#### Mentor Project Review Checklist
 
-- [ ] **Deployment and PR:** The application is deployed (live version), the Pull Request is correctly formatted, and the working branch is up to date with the repository's target branch. _(Penalty: -20 points if the deployment is missing)_.
-- [ ] **AI documentation (`CHANGELOG.md`):** The journal records architectural decisions (component API design, controlled / uncontrolled mode, imperative API justification, and E2E strategy) and briefly describes AI usage without disclosing sensitive data. _(Penalty: -90 points if `CHANGELOG.md` is missing)_.
-- [ ] **UI library ban:** MUI, Ant Design, Radix, Headless UI, and similar libraries are not used. The code is written from scratch. _(Penalty: -100 points if they are used)_.
-- [ ] **Focus on advanced hooks:** The implementation focuses on `useRef`, `useLayoutEffect`, `useId`, `useImperativeHandle`, `useTransition` / `useDeferredValue`, rather than `useMemo` / `useCallback` / `React.memo`. A limited, justified use of memoization (for example, a stable handler in a custom hook) is not penalized. _(Penalty: -20 points if the solution is focused on memoization)_.
-- [ ] **DOM manipulation ban:** Direct DOM access is allowed only through justified refs (focus and measurement) and portals. Subscriptions to `document` / `window` events inside effects with proper cleanup are also allowed (for example, in `useOnClickOutside` or `useKeyPress`), as is temporarily changing `document.body` styles to lock scrolling and restoring them on unmount. `document.getElementById`, `querySelector`, and so on are prohibited. _(Penalty: -50 points for each occurrence)_.
-- [ ] **TypeScript is required:** The project is implemented using TypeScript. _(Penalty: -95 points if TypeScript is missing)_.
-- [ ] **TypeScript strictness:** The `any` type and ignoring directives such as `@ts-ignore` are prohibited. _(Penalty: -20 points for each `any` or `@ts-ignore`)_.
-- [ ] **Test coverage metrics (Vitest + RTL):** Statement coverage ≥ 80%; branch, function, and line coverage ≥ 50%. _(Penalties: statements < 80% (≥ 70%): -10; statements < 70% (≥ 50%): -30; every metric < 50%: -50)_.
-- [ ] **E2E tests (Playwright):** Specs in the `e2e/` folder verify real browser behavior: opening and closing a modal dialog with a focus trap and Escape, keyboard navigation in a combobox, and switching tabs / accordions. Tests run against the built application (`pnpm build && pnpm preview`) and pass in headless mode. _(Penalty: -30 points if E2E tests are missing)_.
+- [ ] **Deployment and PR:** The application is deployed (live version), the Pull Request is correctly formatted, and the working branch is up to date with the repository's target branch.
+- [ ] **AI documentation (`CHANGELOG.md`):** The journal records architectural decisions (component API design, controlled / uncontrolled mode, imperative API justification, and E2E strategy) and briefly describes AI usage without disclosing sensitive data.
+- [ ] **UI library ban:** MUI, Ant Design, Radix, Headless UI, and similar libraries are not used. The code is written from scratch.
+- [ ] **Focus on advanced hooks:** The implementation focuses on `useRef`, `useLayoutEffect`, `useId`, `useImperativeHandle`, `useTransition` / `useDeferredValue`, rather than `useMemo` / `useCallback` / `React.memo`. A limited, justified use of memoization (for example, a stable handler in a custom hook) is not penalized.
+- [ ] **DOM manipulation ban:** Direct DOM access is allowed only through justified refs (focus and measurement) and portals. Subscriptions to `document` / `window` events inside effects with proper cleanup are also allowed (for example, in `useOnClickOutside` or `useKeyPress`), as is temporarily changing `document.body` styles to lock scrolling and restoring them on unmount. `document.getElementById`, `querySelector`, and so on are prohibited.
+- [ ] **TypeScript is required:** The project is implemented using TypeScript.
+- [ ] **TypeScript strictness:** The `any` type and ignoring directives such as `@ts-ignore` are prohibited.
+- [ ] **Test coverage metrics (Vitest + RTL):** Statement coverage ≥ 80%; branch, function, and line coverage ≥ 50%.
+- [ ] **E2E tests (Playwright):** Specs in the `e2e/` folder verify real browser behavior: opening and closing a modal dialog with a focus trap and Escape, keyboard navigation in a combobox, and switching tabs / accordions. Tests run against the built application (`pnpm build && pnpm preview`) and pass in headless mode.
 - [ ] **Quality tooling:** Oxlint, Oxfmt, and Husky are configured for automated pre-commit checks.
 - [ ] **Accessibility and component set:** The project includes a compound component, a modal dialog rendered through a portal, a combobox with `useId` and `useImperativeHandle`, a responsive filterable list, a custom-hook library, and a showcase page, with correct ARIA markup and full keyboard operability.
 

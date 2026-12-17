@@ -4,6 +4,12 @@
 
 > **Starter:** use your repository created from the [rs-react-setup](https://github.com/rolling-scopes-school/rs-react-setup) template (see [Repository requirements](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/README.md#repository-requirements)), switch to its **`advanced-hooks`** branch, and create your working branch from there.
 
+> **Pilot notice.** This course is running in this AI-era format for the **first time**. Tasks,
+> templates and AI harnesses are new and may still contain rough edges. Please leave feedback and
+> report any issue you hit for **each task** (confusing wording, broken links, template bugs, AI
+> assistant quirks, etc.) via this form: **<https://forms.gle/KSnW2ST7XPtAS2PE6>**. Your reports
+> directly shape fixes for the next cohort.
+
 ## 🧠 What you'll build
 
 A small **reusable component kit** plus a **showcase page** that composes it. The focus is **advanced
@@ -106,6 +112,8 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 - No E2E (Playwright) tests: **-30**.
 - Missing `CHANGELOG.md`: **-90**.
 - App not deployed: **-20**.
+- Commits after the deadline: **-40 points**
+- Pull Request doesn't follow guideline (including checkboxes in Score) [PR example](https://rs.school/docs/mentoring/pull-request-review-process#pull-request-requirements-pr): **-10 points**
 
 ## FAQ
 

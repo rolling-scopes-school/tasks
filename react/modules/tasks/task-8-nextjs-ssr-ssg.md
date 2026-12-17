@@ -6,6 +6,12 @@
 
 > **Change from the old task:** there is **no migration** from a previous `api-queries` branch.
 
+> **Pilot notice.** This course is running in this AI-era format for the **first time**. Tasks,
+> templates and AI harnesses are new and may still contain rough edges. Please leave feedback and
+> report any issue you hit for **each task** (confusing wording, broken links, template bugs, AI
+> assistant quirks, etc.) via this form: **<https://forms.gle/KSnW2ST7XPtAS2PE6>**. Your reports
+> directly shape fixes for the next cohort.
+
 ## 🧠 What you'll build
 
 A **server-rendered application** using **Next.js (App Router)** that reuses the "search results + detail
@@ -121,6 +127,8 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 - No E2E (Playwright) tests: **-30**.
 - Missing `CHANGELOG.md`: **-90**.
 - App not deployed: **-20**.
+- Commits after the deadline: **-40 points**
+- Pull Request doesn't follow guideline (including checkboxes in Score) [PR example](https://rs.school/docs/mentoring/pull-request-review-process#pull-request-requirements-pr): **-10 points**
 
 ## FAQ
 

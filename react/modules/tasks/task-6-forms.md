@@ -4,6 +4,12 @@
 
 > **Starter:** use your repository created from the [rs-react-setup](https://github.com/rolling-scopes-school/rs-react-setup) template (see [Repository requirements](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/README.md#repository-requirements)), switch to its **`forms`** branch, and create your working branch from there.
 
+> **Pilot notice.** This course is running in this AI-era format for the **first time**. Tasks,
+> templates and AI harnesses are new and may still contain rough edges. Please leave feedback and
+> report any issue you hit for **each task** (confusing wording, broken links, template bugs, AI
+> assistant quirks, etc.) via this form: **<https://forms.gle/KSnW2ST7XPtAS2PE6>**. Your reports
+> directly shape fixes for the next cohort.
+
 > The accessible **modal** and **autocomplete** can be **either reused from [Task 5 — Advanced Hooks](https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/task-5-advanced-hooks.md) or built from scratch following the same principles** — your call. Either way, this task is about **forms**, so don't let those patterns become the focus.
 
 ## 🧠 What you'll build
@@ -123,6 +129,8 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 - No E2E (Playwright) tests: **-30**.
 - Missing `CHANGELOG.md`: **-90**.
 - App not deployed: **-20**.
+- Commits after the deadline: **-40 points**
+- Pull Request doesn't follow guideline (including checkboxes in Score) [PR example](https://rs.school/docs/mentoring/pull-request-review-process#pull-request-requirements-pr): **-10 points**
 
 ## FAQ
 

@@ -47,7 +47,7 @@ Where application state lives and how components subscribe to it affects perform
 
 ---
 
-### Step 2. Preliminary Mentor Review of Deployment, PR Structure, and Penalty Criteria (may be conducted before the meeting or in parallel with Steps 3–5 while the student demonstrates the application, answers questions, and performs live coding)
+### Step 2. Preliminary Mentor Review of Deployment, PR Structure, and Review Checklist (might be conducted before the meeting or in parallel with Steps 3–5 while the student demonstrates the application, answers questions, and performs live coding)
 
 - **Deployment and PR review:** The mentor opens the deployed live version of the application and reviews the Pull Request structure in the repository (work in a separate branch, commits, and absence of conflicts).
 - **Documentation review:** Check `CHANGELOG.md` for a chronological record of development decisions and architectural branches: library choice (Redux Toolkit or Zustand) and its relationship to the query library in Task 4, the form of the store and slices (products, cart), justification of "Context vs store" (why theme is in Context and the cart is in a store), and the scope and structure of E2E tests. Also check for a brief description of AI-assistant usage that does not disclose sensitive data.
@@ -60,20 +60,19 @@ Where application state lives and how components subscribe to it affects perform
   - **40 points** — Step 1 (theoretical questions);
   - **40 points** — Step 4 (code review and in-depth project discussion);
   - **20 points** — Step 5 (live coding).
-- Penalties from the checklist below are applied in addition to the block scores.
 - The final score cannot be lower than **0** or higher than **100**.
 
-#### Mentor Project Review Checklist and Penalty System
+#### Mentor Project Review Checklist
 
-- [ ] **Deployment and PR:** The application is deployed (live version), the Pull Request is correctly formatted, and the working branch is up to date with the repository's target branch. _(Penalty: -20 points if the deployment is missing)_.
-- [ ] **AI documentation (`CHANGELOG.md`):** The journal records architectural decisions (library choice, store structure, Context vs store, and E2E strategy) and briefly describes AI usage without disclosing sensitive data. _(Penalty: -90 points if `CHANGELOG.md` is missing)_.
-- [ ] **UI library ban:** MUI, Ant Design, and similar libraries are not used. The code is written from scratch. _(Penalty: -100 points if they are used)_.
-- [ ] **Store immutability:** Direct state mutations in Redux / Zustand are prohibited (for example, `state.items.push(...)` outside an Immer reducer or changing an object obtained from `get()` without `set`). _(Penalty: -20 points for each occurrence)_.
-- [ ] **DOM manipulation ban:** Direct DOM manipulation (`document.getElementById`, `querySelector`, and so on) is prohibited. The only allowed exception is setting the theme attribute (for example, `document.documentElement.dataset.theme`) inside `useEffect`. _(Penalty: -50 points for each occurrence)_.
-- [ ] **TypeScript is required:** The project is implemented using TypeScript. _(Penalty: -95 points if TypeScript is missing)_.
-- [ ] **TypeScript strictness:** The `any` type and ignoring directives such as `@ts-ignore` are prohibited. _(Penalty: -20 points for each `any` or `@ts-ignore`)_.
-- [ ] **Test coverage metrics (Vitest + RTL):** Statement coverage ≥ 80%; branch, function, and line coverage ≥ 50%. _(Penalties: statements < 80% (≥ 70%): -10; statements < 70% (≥ 50%): -30; every metric < 50%: -50)_.
-- [ ] **E2E tests (Playwright):** Specs in the `e2e/` folder cover adding items to the cart, changing quantity, preserving the cart during navigation, and switching themes. Tests run against the built application (`pnpm build && pnpm preview`) and pass in headless mode. _(Penalty: -30 points if E2E tests are missing)_.
+- [ ] **Deployment and PR:** The application is deployed (live version), the Pull Request is correctly formatted, and the working branch is up to date with the repository's target branch.
+- [ ] **AI documentation (`CHANGELOG.md`):** The journal records architectural decisions (library choice, store structure, Context vs store, and E2E strategy) and briefly describes AI usage without disclosing sensitive data.
+- [ ] **UI library ban:** MUI, Ant Design, and similar libraries are not used. The code is written from scratch.
+- [ ] **Store immutability:** Direct state mutations in Redux / Zustand are prohibited (for example, `state.items.push(...)` outside an Immer reducer or changing an object obtained from `get()` without `set`).
+- [ ] **DOM manipulation ban:** Direct DOM manipulation (`document.getElementById`, `querySelector`, and so on) is prohibited. The only allowed exception is setting the theme attribute (for example, `document.documentElement.dataset.theme`) inside `useEffect`.
+- [ ] **TypeScript is required:** The project is implemented using TypeScript.
+- [ ] **TypeScript strictness:** The `any` type and ignoring directives such as `@ts-ignore` are prohibited.
+- [ ] **Test coverage metrics (Vitest + RTL):** Statement coverage ≥ 80%; branch, function, and line coverage ≥ 50%.
+- [ ] **E2E tests (Playwright):** Specs in the `e2e/` folder cover adding items to the cart, changing quantity, preserving the cart during navigation, and switching themes. Tests run against the built application (`pnpm build && pnpm preview`) and pass in headless mode.
 - [ ] **Quality tooling:** Oxlint, Oxfmt, and Husky are configured for automated pre-commit checks.
 - [ ] **State distribution:** The cart is stored in a store with partial updates (selective subscription), the theme is stored in Context API, the cart is preserved in `localStorage` across reloads, and written justification for "Context vs store" is present in `README.md` or `CHANGELOG.md`.
 
