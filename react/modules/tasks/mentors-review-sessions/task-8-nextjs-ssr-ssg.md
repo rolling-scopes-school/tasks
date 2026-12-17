@@ -2,7 +2,7 @@
 
 The online Code Review session follows a clear format. It helps objectively evaluate code quality and the student's engineering independence and conscious use of AI tools, while confirming that the student remains the owner of their codebase.
 
-> **Task-specific feature:** The project is created from scratch with `create-next-app` (App Router) and is not migrated from previous tasks. Instead of Oxlint / Oxfmt, the default Next.js ESLint configuration is used. The experimental `vinext` framework may be used instead of Next.js. If the student selected `vinext`, the `next build` / `next start` commands in this plan are replaced with the equivalent `vinext` build and start commands. The student confirms About-page static generation using a method supported by `vinext` (build output or ready-made HTML in build artifacts) and explains the method to the mentor.
+> **Task-specific feature:** The project is created from scratch with `create-next-app` (App Router) and is not migrated from previous tasks. Instead of Oxlint / Oxfmt, the default Next.js ESLint configuration is used. The experimental `vinext` framework might be used instead of Next.js. If the student selected `vinext`, the `next build` / `next start` commands in this plan are replaced with the equivalent `vinext` build and start commands. The student confirms About-page static generation using a method supported by `vinext` (build output or ready-made HTML in build artifacts) and explains the method to the mentor.
 
 ---
 
@@ -50,7 +50,7 @@ The student should understand where code executes — on the server or in the br
 
 ---
 
-### Step 2. Preliminary Mentor Review of Deployment, PR Structure, and Penalty Criteria (may be conducted before the meeting or in parallel with Steps 3–5 while the student demonstrates the application, answers questions, and performs live coding)
+### Step 2. Preliminary Mentor Review of Deployment, PR Structure, and Review Checklist (might be conducted before the meeting or in parallel with Steps 3–5 while the student demonstrates the application, answers questions, and performs live coding)
 
 - **Deployment and PR review:** The mentor opens the deployed live version of the application and reviews the Pull Request structure in the repository (work in a separate branch, commits, and absence of conflicts).
 - **Rendering review:** The mentor opens the page source (View Page Source) or disables JavaScript and verifies that search results and the About page are present in server-rendered HTML. In `next build` output, the mentor verifies that About is marked as static (○ / ●) and the search page as dynamic (ƒ).
@@ -64,18 +64,17 @@ The student should understand where code executes — on the server or in the br
   - **40 points** — Step 1 (theoretical questions);
   - **40 points** — Step 4 (code review and in-depth project discussion);
   - **20 points** — Step 5 (live coding).
-- Penalties from the checklist below are applied in addition to the block scores.
 - The final score cannot be lower than **0** or higher than **100**.
 
-#### Mentor Project Review Checklist and Penalty System
+#### Mentor Project Review Checklist
 
-- [ ] **Deployment and PR:** The application is deployed (live version), the Pull Request is correctly formatted, and the working branch is up to date with the repository's target branch. _(Penalty: -20 points if the deployment is missing)_.
-- [ ] **AI documentation (`CHANGELOG.md`):** The journal records architectural decisions (server / client boundaries, SSG / SSR, server actions versus client libraries, and E2E strategy) and briefly describes AI usage without disclosing sensitive data. _(Penalty: -90 points if `CHANGELOG.md` is missing)_.
-- [ ] **UI library ban:** MUI, Ant Design, and similar libraries are not used. The code is written from scratch. Theme switching, if present, is implemented manually through React Context without `next-themes`. _(Penalty: -100 points if UI libraries are used)_.
-- [ ] **DOM manipulation ban:** Direct DOM manipulation inside components (`document.getElementById`, `querySelector`, and so on) is prohibited. _(Penalty: -50 points for each occurrence)_.
-- [ ] **TypeScript is required:** The project is implemented using TypeScript. _(Penalty: -100 points if TypeScript is missing)_.
-- [ ] **TypeScript strictness:** The `any` type and ignoring directives such as `@ts-ignore` are prohibited. _(Penalty: -20 points for each `any` or `@ts-ignore`)_.
-- [ ] **E2E tests (Playwright):** Specs in the `e2e/` folder cover language switching, navigation between server routes, search through a server action, and CSV export. Tests run against the production server (`next build && next start`) and pass in headless mode. _(Penalty: -30 points if E2E tests are missing)_.
+- [ ] **Deployment and PR:** The application is deployed (live version), the Pull Request is correctly formatted, and the working branch is up to date with the repository's target branch.
+- [ ] **AI documentation (`CHANGELOG.md`):** The journal records architectural decisions (server / client boundaries, SSG / SSR, server actions versus client libraries, and E2E strategy) and briefly describes AI usage without disclosing sensitive data.
+- [ ] **UI library ban:** MUI, Ant Design, and similar libraries are not used. The code is written from scratch. Theme switching, if present, is implemented manually through React Context without `next-themes`.
+- [ ] **DOM manipulation ban:** Direct DOM manipulation inside components (`document.getElementById`, `querySelector`, and so on) is prohibited.
+- [ ] **TypeScript is required:** The project is implemented using TypeScript.
+- [ ] **TypeScript strictness:** The `any` type and ignoring directives such as `@ts-ignore` are prohibited.
+- [ ] **E2E tests (Playwright):** Specs in the `e2e/` folder cover language switching, navigation between server routes, search through a server action, and CSV export. Tests run against the production server (`next build && next start`) and pass in headless mode.
 - [ ] **Quality tooling:** ESLint uses the default Next.js configuration, and the project builds successfully with `next build`.
 - [ ] **Next.js architecture:** The project uses App Router and file-based routing, a shared root layout, a 404 page, next-intl with at least two languages and a client-side switcher, all links through `createNavigation`, all images through `next/image` with `remotePatterns`, the About page is a statically generated server component, search results render on the server, and search, item selection, and CSV generation run on the server.
 

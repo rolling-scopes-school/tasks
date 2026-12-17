@@ -42,7 +42,7 @@ A deep understanding of React fundamentals is the key condition for building sca
 
 ---
 
-### Step 2. Mentor's Preliminary Analysis of Deploy, PR Structure, and Penalty Criteria (can be done before the meeting or in parallel with steps 3-5 while the student demonstrates the app, answers questions, and performs live-coding)
+### Step 2. Mentor's Preliminary Analysis of Deploy, PR Structure, and Review Checklist (might be done before the meeting or in parallel with steps 3-5 while the student demonstrates the app, answers questions, and performs live-coding)
 
 - **Deploy and PR check:** The mentor opens the deployed live version of the app and checks the Pull Request structure in the repository (work in a separate branch, commits, and no conflicts).
 - **Documentation review:** Check `CHANGELOG.md` for recorded development timeline, architectural decision points (for example, choosing between `useState` and `useReducer`, extracting logic into custom hooks), and a brief description of AI assistant usage without exposing sensitive data.
@@ -56,19 +56,17 @@ A deep understanding of React fundamentals is the key condition for building sca
   - **40 points** - Step 1 (theoretical questions);
   - **40 points** - Step 4 (code inspection and deep-dive project review);
   - **20 points** - Step 5 (live-coding).
-- Penalties from the checklist below are applied in addition to the block scores.
 - The final score cannot be below **0** or above **100**.
 
-#### Mentor Checklist for Project Review and Penalty System
+#### Mentor Checklist for Project Review
 
-- [ ] **Deploy and PR:** The app is deployed (live version), the Pull Request is properly formatted, and the working branch is up to date with the target repository branch. _(Penalty: -20 points if the app is not deployed)_.
-- [ ] **AI Documentation (`CHANGELOG.md`):** Presence of a log of decisions made and a brief description of AI usage without publishing sensitive data. _(Penalty: -90 points if `CHANGELOG.md` is missing)_.
-- [ ] **No UI libraries:** Full rejection of MUI, Ant Design, and similar libraries. Code is written from scratch. _(Penalty: -100 points if present)_.
-- [ ] **Architectural component purity:** No class components except ErrorBoundary. _(Penalty: -50 points for each extra class component)_.
-- [ ] **No direct DOM manipulation:** No direct DOM manipulation (`document.getElementById`, `querySelector`, etc.). _(Penalty: -50 points per case)_.
-- [ ] **TypeScript presence:** The project is implemented using TypeScript. _(Penalty: -95 points for absence of TypeScript)_.
-- [ ] **TypeScript strictness:** Usage of `any` types and `@ts-ignore` directives is prohibited. _(Penalty: -20 points for each `any` or `@ts-ignore`)_.
-- [ ] **Test coverage metrics (Vitest + RTL):** Statements coverage >= 80%, branches/functions/lines >= 50%. _(Penalties: statements < 80% (≥ 70%): -10; statements < 70% (≥ 50%): -30; all metrics < 50%: -50)_.
+- [ ] **Deploy and PR:** The app is deployed (live version), the Pull Request is properly formatted, and the working branch is up to date with the target repository branch.
+- [ ] **AI Documentation (`CHANGELOG.md`):** Presence of a log of decisions made and a brief description of AI usage without publishing sensitive data.
+- [ ] **No UI libraries:** Full rejection of MUI, Ant Design, and similar libraries. Code is written from scratch.
+- [ ] **Architectural component purity:** No class components except ErrorBoundary.
+- [ ] **No direct DOM manipulation:** No direct DOM manipulation (`document.getElementById`, `querySelector`, etc.).
+- [ ] **TypeScript presence:** The project is implemented using TypeScript.
+- [ ] **TypeScript strictness:** Usage of `any` types and `@ts-ignore` directives is prohibited.
 - [ ] **Quality tooling:** Oxlint, Oxfmt, and Husky are configured for automatic pre-commit checks.
 - [ ] **State and network request handling:** Correct handling of `idle | loading | success | error`, protection from race conditions, and effect cleanup in `useEffect`.
 

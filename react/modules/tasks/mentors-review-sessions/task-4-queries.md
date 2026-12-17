@@ -47,7 +47,7 @@ Server state follows its own rules: it is asynchronous, can become outdated, and
 
 ---
 
-### Step 2. Preliminary Mentor Review of Deployment, PR Structure, and Penalty Criteria (may be conducted before the meeting or in parallel with Steps 3–5 while the student demonstrates the application, answers questions, and performs live coding)
+### Step 2. Preliminary Mentor Review of Deployment, PR Structure, and Review Checklist (might be conducted before the meeting or in parallel with Steps 3–5 while the student demonstrates the application, answers questions, and performs live coding)
 
 - **Deployment and PR review:** The mentor opens the deployed live version of the application and reviews the Pull Request structure in the repository (work in a separate branch, commits, and absence of conflicts).
 - **Network request review:** The mentor opens the Network tab in DevTools and verifies that reopening an already loaded page or detail card within the cache TTL does not trigger a new request, while the refresh button does.
@@ -61,20 +61,19 @@ Server state follows its own rules: it is asynchronous, can become outdated, and
   - **40 points** — Step 1 (theoretical questions);
   - **40 points** — Step 4 (code review and in-depth project discussion);
   - **20 points** — Step 5 (live coding).
-- Penalties from the checklist below are applied in addition to the block scores.
 - The final score cannot be lower than **0** or higher than **100**.
 
-#### Mentor Project Review Checklist and Penalty System
+#### Mentor Project Review Checklist
 
-- [ ] **Deployment and PR:** The application is deployed (live version), the Pull Request is correctly formatted, and the working branch is up to date with the repository's target branch. _(Penalty: -20 points if the deployment is missing)_.
-- [ ] **AI documentation (`CHANGELOG.md`):** The journal records architectural decisions (query-library choice, cache strategy, invalidation approach, and E2E strategy) and briefly describes AI usage without disclosing sensitive data. _(Penalty: -90 points if `CHANGELOG.md` is missing)_.
-- [ ] **UI library ban:** MUI, Ant Design, and similar libraries are not used. The code is written from scratch (TanStack Query DevTools and Redux DevTools are allowed). _(Penalty: -100 points if they are used)_.
-- [ ] **All requests through a query library:** Direct `fetch` / `axios` calls in components and `useEffect` calls that bypass RTK Query / TanStack Query are prohibited. _(Penalty: -10 points for each such request)_.
-- [ ] **DOM manipulation ban:** Direct DOM manipulation (`document.getElementById`, `querySelector`, and so on) is prohibited. _(Penalty: -50 points for each occurrence)_.
-- [ ] **TypeScript is required:** The project is implemented using TypeScript. _(Penalty: -95 points if TypeScript is missing)_.
-- [ ] **TypeScript strictness:** The `any` type and ignoring directives such as `@ts-ignore` are prohibited. _(Penalty: -20 points for each `any` or `@ts-ignore`)_.
-- [ ] **Test coverage metrics (Vitest + RTL):** Statement coverage ≥ 80%; branch, function, and line coverage ≥ 50%. _(Penalties: statements < 80% (≥ 70%): -10; statements < 70% (≥ 50%): -30; every metric < 50%: -50)_.
-- [ ] **E2E tests (Playwright):** Specs in the `e2e/` folder cover search and pagination, opening a cached detail card, manual refresh, and loading and error states with the network stubbed through `page.route`. Tests run against the built application (`pnpm build && pnpm preview`) and pass in headless mode. _(Penalty: -30 points if E2E tests are missing)_.
+- [ ] **Deployment and PR:** The application is deployed (live version), the Pull Request is correctly formatted, and the working branch is up to date with the repository's target branch.
+- [ ] **AI documentation (`CHANGELOG.md`):** The journal records architectural decisions (query-library choice, cache strategy, invalidation approach, and E2E strategy) and briefly describes AI usage without disclosing sensitive data.
+- [ ] **UI library ban:** MUI, Ant Design, and similar libraries are not used. The code is written from scratch (TanStack Query DevTools and Redux DevTools are allowed).
+- [ ] **All requests through a query library:** Direct `fetch` / `axios` calls in components and `useEffect` calls that bypass RTK Query / TanStack Query are prohibited.
+- [ ] **DOM manipulation ban:** Direct DOM manipulation (`document.getElementById`, `querySelector`, and so on) is prohibited.
+- [ ] **TypeScript is required:** The project is implemented using TypeScript.
+- [ ] **TypeScript strictness:** The `any` type and ignoring directives such as `@ts-ignore` are prohibited.
+- [ ] **Test coverage metrics (Vitest + RTL):** Statement coverage ≥ 80%; branch, function, and line coverage ≥ 50%.
+- [ ] **E2E tests (Playwright):** Specs in the `e2e/` folder cover search and pagination, opening a cached detail card, manual refresh, and loading and error states with the network stubbed through `page.route`. Tests run against the built application (`pnpm build && pnpm preview`) and pass in headless mode.
 - [ ] **Quality tooling:** Oxlint, Oxfmt, and Husky are configured for automated pre-commit checks.
 - [ ] **Caching and configuration:** Cache TTL is configured through an environment variable (for example, `VITE_CACHE_TTL`) with a safe default value. Returning to a previously loaded page does not trigger a request, the refresh button invalidates the corresponding cache entry, and errors are displayed with clear, user-friendly text.
 

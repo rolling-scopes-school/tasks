@@ -48,7 +48,7 @@ Forms are a primary channel for user input and one of the most common sources of
 
 ---
 
-### Step 2. Preliminary Mentor Review of Deployment, PR Structure, and Penalty Criteria (may be conducted before the meeting or in parallel with Steps 3–5 while the student demonstrates the application, answers questions, and performs live coding)
+### Step 2. Preliminary Mentor Review of Deployment, PR Structure, and Review Checklist (might be conducted before the meeting or in parallel with Steps 3–5 while the student demonstrates the application, answers questions, and performs live coding)
 
 - **Deployment and PR review:** The mentor opens the deployed live version of the application and reviews the Pull Request structure in the repository (work in a separate branch, commits, and absence of conflicts).
 - **Form review:** The mentor fills out both forms with invalid and valid data and checks error output, password-strength indication, image upload, and highlighting of the new card.
@@ -62,22 +62,21 @@ Forms are a primary channel for user input and one of the most common sources of
   - **40 points** — Step 1 (theoretical questions);
   - **40 points** — Step 4 (code review and in-depth project discussion);
   - **20 points** — Step 5 (live coding).
-- Penalties from the checklist below are applied in addition to the block scores.
 - The final score cannot be lower than **0** or higher than **100**.
 
-#### Mentor Project Review Checklist and Penalty System
+#### Mentor Project Review Checklist
 
-- [ ] **Deployment and PR:** The application is deployed (live version), the Pull Request is correctly formatted, and the working branch is up to date with the repository's target branch. _(Penalty: -20 points if the deployment is missing)_.
-- [ ] **AI documentation (`CHANGELOG.md`):** The journal records architectural decisions (validation library, state library, uncontrolled-form strategy, reuse of the modal and autocomplete, and E2E strategy) and briefly describes AI usage without disclosing sensitive data. _(Penalty: -90 points if `CHANGELOG.md` is missing)_.
-- [ ] **UI library ban:** MUI, Ant Design, Radix, Headless UI, and similar libraries are not used. The code is written from scratch (Tailwind and icon libraries are allowed). _(Penalty: -100 points if they are used)_.
-- [ ] **Schema-based validation:** Validation for both forms is performed with one Zod or Yup schema rather than manual checks. _(Penalty: -25 points if validation is implemented without Zod / Yup)_. If Zod / Yup is used but the forms are validated with different schemas, no penalty is applied, but this is considered during Step 4 evaluation (question 4.4).
-- [ ] **DOM manipulation ban:** Direct DOM manipulation inside components (`document.getElementById`, `querySelector`, and so on) is prohibited. Allowed exceptions: reading uncontrolled form values through refs or `FormData`, managing focus through refs, rendering through a portal, subscribing to `document` / `window` events inside effects with proper cleanup (for example, closing a modal on an outside click), and temporarily changing `document.body` styles to lock scrolling and restoring them when the modal closes. _(Penalty: -50 points for each occurrence)_.
-- [ ] **TypeScript is required:** The project is implemented using TypeScript. _(Penalty: -95 points if TypeScript is missing)_.
-- [ ] **TypeScript strictness:** The `any` type and ignoring directives such as `@ts-ignore` are prohibited. _(Penalty: -20 points for each `any` or `@ts-ignore`)_.
-- [ ] **Test coverage metrics (Vitest + RTL):** Statement coverage ≥ 80%; branch, function, and line coverage ≥ 50%. _(Penalties: statements < 80% (≥ 70%): -10; statements < 70% (≥ 50%): -30; every metric < 50%: -50)_.
-- [ ] **E2E tests (Playwright):** Specs in the `e2e/` folder cover filling and submitting each form, displaying validation errors, uploading an image, and showing and highlighting a new card. Tests run against the built application (`pnpm build && pnpm preview`) and pass in headless mode. _(Penalty: -30 points if E2E tests are missing)_.
+- [ ] **Deployment and PR:** The application is deployed (live version), the Pull Request is correctly formatted, and the working branch is up to date with the repository's target branch.
+- [ ] **AI documentation (`CHANGELOG.md`):** The journal records architectural decisions (validation library, state library, uncontrolled-form strategy, reuse of the modal and autocomplete, and E2E strategy) and briefly describes AI usage without disclosing sensitive data.
+- [ ] **UI library ban:** MUI, Ant Design, Radix, Headless UI, and similar libraries are not used. The code is written from scratch (Tailwind and icon libraries are allowed).
+- [ ] **Schema-based validation:** Validation for both forms is performed with one Zod or Yup schema rather than manual checks. If Zod / Yup is used but the forms are validated with different schemas, but this is considered during Step 4 evaluation (question 4.4).
+- [ ] **DOM manipulation ban:** Direct DOM manipulation inside components (`document.getElementById`, `querySelector`, and so on) is prohibited. Allowed exceptions: reading uncontrolled form values through refs or `FormData`, managing focus through refs, rendering through a portal, subscribing to `document` / `window` events inside effects with proper cleanup (for example, closing a modal on an outside click), and temporarily changing `document.body` styles to lock scrolling and restoring them when the modal closes.
+- [ ] **TypeScript is required:** The project is implemented using TypeScript.
+- [ ] **TypeScript strictness:** The `any` type and ignoring directives such as `@ts-ignore` are prohibited.
+- [ ] **Test coverage metrics (Vitest + RTL):** Statement coverage ≥ 80%; branch, function, and line coverage ≥ 50%.
+- [ ] **E2E tests (Playwright):** Specs in the `e2e/` folder cover filling and submitting each form, displaying validation errors, uploading an image, and showing and highlighting a new card. Tests run against the built application (`pnpm build && pnpm preview`) and pass in headless mode.
 - [ ] **Quality tooling:** Oxlint, Oxfmt, and Husky are configured for automated pre-commit checks.
-- [ ] **Two form strategies:** The uncontrolled form is implemented **without** React Hook Form, its field values are not stored in React state (derived data such as password-strength level may be stored), and it is validated only on submission. The React Hook Form-based form uses live validation and has its submit button disabled while the form is invalid. Both forms open in an accessible modal dialog (portal, focus trap, Escape, outside click, and focus restoration), while submission history and the country list are stored in the store.
+- [ ] **Two form strategies:** The uncontrolled form is implemented **without** React Hook Form, its field values are not stored in React state (derived data such as password-strength level might be stored), and it is validated only on submission. The React Hook Form-based form uses live validation and has its submit button disabled while the form is invalid. Both forms open in an accessible modal dialog (portal, focus trap, Escape, outside click, and focus restoration), while submission history and the country list are stored in the store.
 
 ---
 

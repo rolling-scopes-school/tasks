@@ -10,47 +10,46 @@ For an example of how this component can be used with `@Input()` properties, see
 
 ```html
 @if (item.children?.length) {
-  <button
-    type="button"
-    class="sidebar-nav-item"
-    [attr.aria-expanded]="expanded"
-    [attr.aria-label]="item.label"
-    (click)="toggle()"
-  >
-    <app-icon [name]="item.icon" />
-    <span>{{ item.label }}</span>
-    <span class="sidebar-nav-item__arrow" aria-hidden="true">
-      {{ expanded ? '⌄' : '›' }}
-    </span>
-  </button>
+<button
+  type="button"
+  class="sidebar-nav-item"
+  [attr.aria-expanded]="expanded"
+  [attr.aria-label]="item.label"
+  (click)="toggle()"
+>
+  <app-icon [name]="item.icon" />
+  <span>{{ item.label }}</span>
+  <span class="sidebar-nav-item__arrow" aria-hidden="true">
+    {{ expanded ? '⌄' : '›' }}
+  </span>
+</button>
 
-  @if (expanded) {
-    <ul class="sidebar-nav-subitems">
-      @for (child of item.children; track child.id) {
-        <li>
-          <button
-            type="button"
-            class="sidebar-nav-subitem"
-            [class.sidebar-nav-subitem--active]="activeChildId === child.id"
-            [attr.aria-current]="activeChildId === child.id ? 'page' : null"
-          >
-            {{ child.label }}
-          </button>
-        </li>
-      }
-    </ul>
+@if (expanded) {
+<ul class="sidebar-nav-subitems">
+  @for (child of item.children; track child.id) {
+  <li>
+    <button
+      type="button"
+      class="sidebar-nav-subitem"
+      [class.sidebar-nav-subitem--active]="activeChildId === child.id"
+      [attr.aria-current]="activeChildId === child.id ? 'page' : null"
+    >
+      {{ child.label }}
+    </button>
+  </li>
   }
-} @else {
-  <button
-    type="button"
-    class="sidebar-nav-item"
-    [class.sidebar-nav-item--active]="active"
-    [attr.aria-current]="active ? 'page' : null"
-    [attr.aria-label]="item.label"
-  >
-    <app-icon [name]="item.icon" />
-    <span>{{ item.label }}</span>
-  </button>
+</ul>
+} } @else {
+<button
+  type="button"
+  class="sidebar-nav-item"
+  [class.sidebar-nav-item--active]="active"
+  [attr.aria-current]="active ? 'page' : null"
+  [attr.aria-label]="item.label"
+>
+  <app-icon [name]="item.icon" />
+  <span>{{ item.label }}</span>
+</button>
 }
 ```
 
@@ -77,6 +76,7 @@ For an example of how this component can be used with `@Input()` properties, see
   ```
 
   The parent component passes these values through template bindings, for example `[item]="item"` and `[active]="item.id === activeItem"`. If signal inputs are used, access `item()`, `active()`, and `activeChildId()` in TypeScript and template bindings. In the signal-input example, use `item().children`, `item().label`, `item().icon`, and `active()` instead of signal objects directly.
+
 - The component exposes an optional typed output for notifying the parent when a navigation item or sub-item is selected:
 
   ```ts
@@ -88,6 +88,7 @@ For an example of how this component can be used with `@Input()` properties, see
   ```
 
   Emit the selected item's `id` when it is activated, for example `itemSelected.emit(item().id)`. The output binding can be used as `(itemSelected)="handleItemSelection($event)"`. Accordion expansion state may remain internal and does not require an output.
+
 - It renders the item label and icon.
 - It visibly highlights the active item using the active navigation state.
 - It applies `aria-current="page"` and an active CSS class to the currently selected item using the local active state. `ActiveNavDirective` is not required in this sprint.
