@@ -10,16 +10,10 @@ For an example of how this composition can be structured, see below:
 <header class="app-header">
   <app-header-brand />
 
-  <app-header-search
-    [query]="searchQuery"
-    (search)="handleSearch($event)"
-  />
+  <app-header-search [query]="searchQuery" (search)="handleSearch($event)" />
 
   <div class="app-header__actions">
-    <app-header-actions
-      [darkTheme]="true"
-      (themeToggle)="toggleTheme()"
-    />
+    <app-header-actions [darkTheme]="true" (themeToggle)="toggleTheme()" />
 
     <app-header-user-profile
       [user]="currentUser"

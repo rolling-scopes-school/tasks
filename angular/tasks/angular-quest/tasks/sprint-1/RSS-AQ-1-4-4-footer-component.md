@@ -24,26 +24,20 @@ For an example of the component structure, see below:
 <footer class="app-footer">
   <p>
     {{ teamName }} ·
-    <a [href]="teamGitHubUrl" target="_blank">
-      Repository
-    </a>
+    <a [href]="teamGitHubUrl" target="_blank"> Repository </a>
   </p>
 
   <ul class="team-members">
     @for (member of teamMembers; track member.name) {
-      <li>
-        <a [href]="member.githubUrl" target="_blank">
-          {{ member.name }}
-        </a>
-      </li>
+    <li>
+      <a [href]="member.githubUrl" target="_blank"> {{ member.name }} </a>
+    </li>
     }
   </ul>
 
   <p>{{ year }}</p>
   <p>
-    <a [href]="courseUrl" target="_blank">
-      {{ courseName }}
-    </a>
+    <a [href]="courseUrl" target="_blank"> {{ courseName }} </a>
   </p>
 </footer>
 ```

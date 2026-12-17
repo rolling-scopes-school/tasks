@@ -9,10 +9,7 @@ The structure and examples below are recommendations that illustrate one way to 
 For an example of how this component can be used, see below:
 
 ```html
-<app-header-brand
-  name="Angular Learn"
-  tagline="Learning platform"
-/>
+<app-header-brand name="Angular Learn" tagline="Learning platform" />
 ```
 
 For an example of the component structure, see below:
@@ -23,7 +20,7 @@ For an example of the component structure, see below:
   <div class="header-brand__text">
     <span class="header-brand__name">{{ name }}</span>
     @if (tagline) {
-      <span class="header-brand__tagline">{{ tagline }}</span>
+    <span class="header-brand__tagline">{{ tagline }}</span>
     }
   </div>
 </div>
