@@ -22,11 +22,7 @@ For an example of the component structure, see below:
 ```html
 <div class="header-search">
   <app-icon name="search" />
-  <input
-    type="search"
-    [value]="query"
-    [placeholder]="placeholder"
-  />
+  <input type="search" [value]="query" [placeholder]="placeholder" />
 </div>
 ```
 

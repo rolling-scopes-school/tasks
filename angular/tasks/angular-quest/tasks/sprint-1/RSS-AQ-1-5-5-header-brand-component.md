@@ -9,14 +9,12 @@ The structure and examples below are recommendations that illustrate one way to 
 For an example of how this component can be used, see below:
 
 ```html
-<app-header-brand
-  name="Angular Learn"
-  tagline="Learning platform"
-/>
+<app-header-brand name="Angular Learn" tagline="Learning platform" />
 ```
 
 For an example of the component structure, see below:
 
+<!-- prettier-ignore -->
 ```html
 <div class="header-brand">
   <img class="header-brand__logo" src="assets/angular-logo.svg" alt="" />

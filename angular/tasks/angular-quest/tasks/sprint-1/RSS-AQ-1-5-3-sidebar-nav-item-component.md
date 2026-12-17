@@ -8,6 +8,7 @@ The structure and examples below are recommendations that illustrate one way to 
 
 For an example of how this component can be used with `@Input()` properties, see below:
 
+<!-- prettier-ignore -->
 ```html
 @if (item.children?.length) {
   <button
@@ -77,6 +78,7 @@ For an example of how this component can be used with `@Input()` properties, see
   ```
 
   The parent component passes these values through template bindings, for example `[item]="item"` and `[active]="item.id === activeItem"`. If signal inputs are used, access `item()`, `active()`, and `activeChildId()` in TypeScript and template bindings. In the signal-input example, use `item().children`, `item().label`, `item().icon`, and `active()` instead of signal objects directly.
+
 - The component exposes an optional typed output for notifying the parent when a navigation item or sub-item is selected:
 
   ```ts
@@ -88,6 +90,7 @@ For an example of how this component can be used with `@Input()` properties, see
   ```
 
   Emit the selected item's `id` when it is activated, for example `itemSelected.emit(item().id)`. The output binding can be used as `(itemSelected)="handleItemSelection($event)"`. Accordion expansion state may remain internal and does not require an output.
+
 - It renders the item label and icon.
 - It visibly highlights the active item using the active navigation state.
 - It applies `aria-current="page"` and an active CSS class to the currently selected item using the local active state. `ActiveNavDirective` is not required in this sprint.
