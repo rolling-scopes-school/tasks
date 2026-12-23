@@ -2,7 +2,7 @@
 
 This course is designed for developers who already have solid experience with JavaScript, TypeScript, and web development in general. You should feel confident building things in the browser, understand how the DOM works, be familiar with async patterns, and know your way around TypeScript.
 
-The course lasts **12 weeks** and requires approximately **20–40 hours of study per week**.
+The course includes **12 weeks of study** and a **one-week holiday break**, and requires approximately **20–40 hours of study per week**.
 
 All webinars are recorded and available on our [YouTube](https://www.youtube.com/@RSSchool).
 
@@ -63,28 +63,30 @@ After successfully completing the team task and passing the Angular interview, y
 
 - [Sprint_1 task](tasks/angular-quest/sprint-1.md)
 
-### Sprint 2 (28.12.2026 – 10.01.2027)
+### Holiday Break (28.12.2026 – 03.01.2027)
+
+### Sprint 2 (04.01.2027 – 17.01.2027)
 
 - [Sprint_2 task](TBD)
 - [Cross-interview](TBD)
 
-### Sprint 3 (11.01.2027 – 24.01.2027)
+### Sprint 3 (18.01.2027 – 31.01.2027)
 
 - [Sprint_3 task](TBD)
 - [Cross-interview](TBD)
 - [Cross-interview with Mentor](TBD)
 
-### Sprint 4 (25.01.2027 – 07.02.2027)
+### Sprint 4 (01.02.2027 – 14.02.2027)
 
 - [Sprint_4 task](TBD)
 - [Cross-interview](TBD)
 
-### Sprint 5 (08.02.2027 – 21.02.2027)
+### Sprint 5 (15.02.2027 – 28.02.2027)
 
 - [Sprint_5 task](TBD)
 - [Cross-interview](TBD)
 
-### Sprint 6 (22.02.2027 – 07.03.2027)
+### Sprint 6 (01.03.2027 – 14.03.2027)
 
 - [Sprint_6 task](TBD)
 - [Cross-interview](TBD)
