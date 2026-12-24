@@ -34,7 +34,7 @@ Students are encouraged to study the following resources:
 3. **RS Materials:**
    - [Event Loop and Animations Lecture [RU]](https://youtu.be/dG5ZaHYdre8)
    - [Event Loop and Animations Lecture Slides](http://rolling-scopes.github.io/slides/school/event-loop/)
-   - [Animations Slides](http://wontem.github.io/slides/animations/)
+   - [Animations Slides](https://kdziamura.github.io/wontem.github.io/slides/animations/)
 
 ## Practice 💻
 
@@ -61,3 +61,4 @@ Expand your knowledge with these additional materials:
 - **Tools:**
   - [Loupe](http://latentflip.com/loupe)
   - [JavaScript Visualizer 9000](https://www.jsv9000.app/)
+  - [JavaScript Event Loop Visualizer](https://frontendatlas.com/javascript/trivia/js-event-loop)
