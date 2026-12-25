@@ -109,7 +109,6 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 - Class components: **-50 each**. · Direct DOM manipulation or navigation bypassing the router (e.g. `window.location.href = ...`): **-50 each**.
 - Component libraries (MUI/AntD): **-100**.
 - Coverage below thresholds: statements <80% (≥70%): **-10**; <70% (≥50%): **-30**; all <50%: **-50**.
-- No E2E (Playwright) tests: **-30**.
 - Missing `CHANGELOG.md`: **-90**.
 - App not deployed: **-20**.
 - Commits after the deadline: **-40 points**
