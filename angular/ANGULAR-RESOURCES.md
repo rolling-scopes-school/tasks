@@ -93,6 +93,7 @@
 - [RxJS API reference](https://rxjs-dev.firebaseapp.com/api)
 - [RxJS Guide: Higher-Order Observables](https://rxjs.dev/guide/higher-order-observables)
 - [Graphic marble diagrams](https://rxmarbles.com)
+- [switchMap, mergeMap, concatMap and exhaustMap playground](https://frontendatlas.com/angular/trivia/rxjs-switchmap-mergemap-exhaustmap-concatmap-angular-when-to-use)
 
 ---
 
