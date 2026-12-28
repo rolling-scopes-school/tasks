@@ -102,7 +102,6 @@ in `docs/` — the assistant follows those rules and keeps the decision log with
 ## Penalties
 
 - TypeScript not used: **-95** · each `any`: **-20** · each `ts-ignore`: **-20**.
-- Direct state mutation in the store: **-20 each**.
 - Direct DOM manipulation (except theme attribute toggling in `useEffect`): **-50 each**.
 - Component libraries (MUI/AntD): **-100**.
 - Coverage below thresholds: statements <80% (≥70%): **-10**; <70% (≥50%): **-30**; all <50%: **-50**.
